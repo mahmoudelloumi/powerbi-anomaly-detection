@@ -1,0 +1,4846 @@
+SalesOrderLineKey,RuleId,TypeAnomalie
+43659011,IF01,Statistique
+43665006,IF01,Statistique
+43668021,ST01,Statistique
+43673008,IF01,Statistique
+43675007,IF01,Statistique
+43677009,IF01,Statistique
+43681021,IF01,Statistique
+43689020,ST02,Statistique
+43690003,IF01,Statistique
+43692003,ST02,Statistique
+43692005,ST02,Statistique
+43692005,IF01,Statistique
+43692009,ST02,Statistique
+43692013,IF01,Statistique
+43694010,IF01,Statistique
+43846002,IF01,Statistique
+43847002,IF01,Statistique
+43851011,IF01,Statistique
+43861006,ST02,Statistique
+43861021,ST02,Statistique
+43861021,IF01,Statistique
+43863002,IF01,Statistique
+43871001,IF01,Statistique
+43873028,ST01,Statistique
+43875009,ST01,Statistique
+43875010,DQ01,Erreur de données
+43875012,DQ01,Erreur de données
+43875014,ST02,Statistique
+43875016,IF01,Statistique
+43879026,DQ01,Erreur de données
+43881008,DQ01,Erreur de données
+43883006,IF01,Statistique
+43884004,ST02,Statistique
+43884004,IF01,Statistique
+43884005,ST02,Statistique
+43884005,IF01,Statistique
+43884013,ST02,Statistique
+43884014,IF01,Statistique
+43884017,DQ01,Erreur de données
+43886007,IF01,Statistique
+43895001,IF01,Statistique
+43898001,DQ01,Erreur de données
+43898005,IF01,Statistique
+43898013,DQ01,Erreur de données
+43898018,ST02,Statistique
+43898020,ST02,Statistique
+43902005,ST01,Statistique
+43902015,IF01,Statistique
+43902016,ST01,Statistique
+43906003,DQ01,Erreur de données
+43906007,IF01,Statistique
+43907022,IF01,Statistique
+43911008,IF01,Statistique
+43912002,ST01,Statistique
+43913009,IF01,Statistique
+43916009,IF01,Statistique
+44074002,IF01,Statistique
+44083003,IF01,Statistique
+44085005,IF01,Statistique
+44086015,ST02,Statistique
+44086015,IF01,Statistique
+44086017,ST01,Statistique
+44086018,ST02,Statistique
+44086018,IF01,Statistique
+44090011,IF01,Statistique
+44093011,IF01,Statistique
+44098005,DQ01,Erreur de données
+44100008,ST01,Statistique
+44100009,DQ01,Erreur de données
+44100017,IF01,Statistique
+44103005,IF01,Statistique
+44109013,IF01,Statistique
+44111011,IF01,Statistique
+44113005,IF01,Statistique
+44113010,ST02,Statistique
+44114012,IF01,Statistique
+44115013,IF01,Statistique
+44115017,ST02,Statistique
+44119003,IF01,Statistique
+44121003,ST02,Statistique
+44121012,ST02,Statistique
+44128011,IF01,Statistique
+44129019,ST02,Statistique
+44129025,ST02,Statistique
+44129030,IF01,Statistique
+44283001,ST02,Statistique
+44283007,DQ01,Erreur de données
+44283009,ST02,Statistique
+44284004,DQ01,Erreur de données
+44284011,ST02,Statistique
+44284011,IF01,Statistique
+44284016,IF01,Statistique
+44285001,DQ01,Erreur de données
+44285013,ST01,Statistique
+44288016,IF01,Statistique
+44291001,ST01,Statistique
+44292001,IF01,Statistique
+44293006,IF01,Statistique
+44294003,DQ01,Erreur de données
+44295009,IF01,Statistique
+44299021,IF01,Statistique
+44305010,DQ01,Erreur de données
+44306006,ST02,Statistique
+44306020,IF01,Statistique
+44314011,ST02,Statistique
+44314011,IF01,Statistique
+44316001,IF01,Statistique
+44317009,ST02,Statistique
+44317014,ST02,Statistique
+44317021,ST02,Statistique
+44317021,IF01,Statistique
+44317028,ST02,Statistique
+44317028,IF01,Statistique
+44318001,DQ01,Erreur de données
+44319010,IF01,Statistique
+44481006,IF01,Statistique
+44483003,IF01,Statistique
+44488019,IF01,Statistique
+44489002,DQ01,Erreur de données
+44490002,IF01,Statistique
+44492016,IF01,Statistique
+44493009,IF01,Statistique
+44494017,IF01,Statistique
+44500005,IF01,Statistique
+44506016,ST02,Statistique
+44506024,ST02,Statistique
+44506025,IF01,Statistique
+44506029,ST02,Statistique
+44509008,ST01,Statistique
+44509010,IF01,Statistique
+44509029,ST02,Statistique
+44511004,IF01,Statistique
+44513011,IF01,Statistique
+44515002,IF01,Statistique
+44518003,DQ01,Erreur de données
+44518008,DQ01,Erreur de données
+44518010,DQ01,Erreur de données
+44518013,ST02,Statistique
+44518013,IF01,Statistique
+44518019,IF01,Statistique
+44520002,ST02,Statistique
+44520002,IF01,Statistique
+44520007,IF01,Statistique
+44520009,ST02,Statistique
+44520034,ST02,Statistique
+44521007,IF01,Statistique
+44523001,DQ01,Erreur de données
+44523015,IF01,Statistique
+44525007,ST02,Statistique
+44525016,ST02,Statistique
+44525016,IF01,Statistique
+44525018,DQ01,Erreur de données
+44525019,ST02,Statistique
+44525019,IF01,Statistique
+44525026,ST02,Statistique
+44525026,IF01,Statistique
+44528002,ST02,Statistique
+44528002,IF01,Statistique
+44528009,ST02,Statistique
+44528009,IF01,Statistique
+44528011,ST02,Statistique
+44528011,IF01,Statistique
+44530001,ST02,Statistique
+44530003,ST02,Statistique
+44530003,IF01,Statistique
+44530004,DQ01,Erreur de données
+44530006,ST02,Statistique
+44530006,IF01,Statistique
+44530012,ST02,Statistique
+44533010,IF01,Statistique
+44534010,DQ01,Erreur de données
+44538004,IF01,Statistique
+44538005,ST01,Statistique
+44540016,IF01,Statistique
+44541007,IF01,Statistique
+44542002,IF01,Statistique
+44547003,ST02,Statistique
+44547003,IF01,Statistique
+44547007,ST02,Statistique
+44547028,DQ01,Erreur de données
+44547029,ST02,Statistique
+44547029,IF01,Statistique
+44549012,DQ01,Erreur de données
+44552001,ST02,Statistique
+44552010,ST02,Statistique
+44552015,ST02,Statistique
+44552015,IF01,Statistique
+44566010,IF01,Statistique
+44567009,IF01,Statistique
+44569009,IF01,Statistique
+44570015,ST01,Statistique
+44742002,ST02,Statistique
+44742006,ST02,Statistique
+44742006,IF01,Statistique
+44742010,DQ01,Erreur de données
+44742015,ST02,Statistique
+44742020,ST02,Statistique
+44743001,ST02,Statistique
+44743001,IF01,Statistique
+44745013,ST02,Statistique
+44745015,IF01,Statistique
+44747002,IF01,Statistique
+44749030,IF01,Statistique
+44750001,ST01,Statistique
+44750006,ST02,Statistique
+44750022,IF01,Statistique
+44752005,IF01,Statistique
+44754002,ST02,Statistique
+44755022,IF01,Statistique
+44756001,ST01,Statistique
+44758023,IF01,Statistique
+44761001,ST02,Statistique
+44761010,ST02,Statistique
+44762006,ST02,Statistique
+44762006,IF01,Statistique
+44762007,IF01,Statistique
+44762015,ST02,Statistique
+44762015,IF01,Statistique
+44762020,DQ01,Erreur de données
+44762021,ST02,Statistique
+44762021,IF01,Statistique
+44765011,IF01,Statistique
+44767007,IF01,Statistique
+44768023,IF01,Statistique
+44771006,IF01,Statistique
+44772021,IF01,Statistique
+44773002,ST02,Statistique
+44774002,IF01,Statistique
+44774009,DQ01,Erreur de données
+44775002,IF01,Statistique
+44777002,IF01,Statistique
+44777005,ST02,Statistique
+44777009,ST01,Statistique
+44777017,ST02,Statistique
+44777017,IF01,Statistique
+44778018,ST02,Statistique
+44781001,IF01,Statistique
+44787007,IF01,Statistique
+44788001,ST01,Statistique
+44788005,ST02,Statistique
+44788009,ST02,Statistique
+44788009,IF01,Statistique
+44792006,DQ01,Erreur de données
+44795004,DQ01,Erreur de données
+44795005,ST02,Statistique
+44795010,ST01,Statistique
+44795018,DQ01,Erreur de données
+44797003,ST02,Statistique
+44797008,ST02,Statistique
+44797016,IF01,Statistique
+44797018,DQ01,Erreur de données
+44797019,ST02,Statistique
+44797028,ST02,Statistique
+44797029,ST01,Statistique
+44797029,ST02,Statistique
+44797029,IF01,Statistique
+44798001,IF01,Statistique
+44802002,IF01,Statistique
+45043005,IF01,Statistique
+45047003,ST01,Statistique
+45047008,DQ01,Erreur de données
+45047011,ST02,Statistique
+45047014,ST02,Statistique
+45053004,IF01,Statistique
+45055017,IF01,Statistique
+45061004,ST02,Statistique
+45061004,IF01,Statistique
+45061011,IF01,Statistique
+45062001,IF01,Statistique
+45064006,IF01,Statistique
+45064010,ST02,Statistique
+45067001,IF01,Statistique
+45074023,IF01,Statistique
+45076002,IF01,Statistique
+45270002,IF01,Statistique
+45274007,ST02,Statistique
+45284011,IF01,Statistique
+45288017,ST02,Statistique
+45288018,IF01,Statistique
+45288021,ST02,Statistique
+45291016,IF01,Statistique
+45296006,IF01,Statistique
+45298009,IF01,Statistique
+45300012,ST02,Statistique
+45300012,IF01,Statistique
+45300013,ST02,Statistique
+45301004,ST02,Statistique
+45301025,IF01,Statistique
+45303003,IF01,Statistique
+45305013,ST02,Statistique
+45305013,IF01,Statistique
+45308006,ST02,Statistique
+45308006,IF01,Statistique
+45308008,ST02,Statistique
+45308008,IF01,Statistique
+45308016,ST02,Statistique
+45315014,ST01,Statistique
+45318012,IF01,Statistique
+45321011,DQ01,Erreur de données
+45323006,DQ01,Erreur de données
+45323007,ST02,Statistique
+45323017,ST01,Statistique
+45323018,ST02,Statistique
+45323025,ST02,Statistique
+45328003,ST02,Statistique
+45328003,IF01,Statistique
+45328005,IF01,Statistique
+45334001,IF01,Statistique
+45335002,IF01,Statistique
+45341006,DQ01,Erreur de données
+45344012,IF01,Statistique
+45516018,IF01,Statistique
+45520015,IF01,Statistique
+45522005,IF01,Statistique
+45527021,IF01,Statistique
+45529004,ST02,Statistique
+45529004,IF01,Statistique
+45529007,ST02,Statistique
+45532009,IF01,Statistique
+45535006,IF01,Statistique
+45536016,IF01,Statistique
+45538011,IF01,Statistique
+45542001,IF01,Statistique
+45550026,IF01,Statistique
+45552011,IF01,Statistique
+45553002,DQ01,Erreur de données
+45553006,ST02,Statistique
+45554009,IF01,Statistique
+45554011,ST02,Statistique
+45555003,ST02,Statistique
+45555003,IF01,Statistique
+45555010,IF01,Statistique
+45560011,IF01,Statistique
+45564009,ST02,Statistique
+45564009,IF01,Statistique
+45568005,IF01,Statistique
+45571021,ST01,Statistique
+45575011,ST01,Statistique
+45575014,IF01,Statistique
+45575022,ST02,Statistique
+45575022,IF01,Statistique
+45781007,ST02,Statistique
+45781012,ST02,Statistique
+45782004,DQ01,Erreur de données
+45782017,IF01,Statistique
+45783005,DQ01,Erreur de données
+45786001,ST02,Statistique
+45786004,IF01,Statistique
+45786015,ST02,Statistique
+45786021,ST02,Statistique
+45786024,DQ01,Erreur de données
+45786026,ST02,Statistique
+45786026,IF01,Statistique
+45786027,ST02,Statistique
+45793022,IF01,Statistique
+45794009,ST02,Statistique
+45795004,IF01,Statistique
+45796009,IF01,Statistique
+45797008,IF01,Statistique
+45798027,IF01,Statistique
+45799013,IF01,Statistique
+45800001,IF01,Statistique
+45802014,ST02,Statistique
+45807004,ST01,Statistique
+45812006,IF01,Statistique
+45813005,ST02,Statistique
+45813006,ST01,Statistique
+45813015,ST02,Statistique
+45813019,IF01,Statistique
+45814006,IF01,Statistique
+46028009,IF01,Statistique
+46032009,IF01,Statistique
+46042012,ST01,Statistique
+46044017,IF01,Statistique
+46045012,ST02,Statistique
+46045014,IF01,Statistique
+46054009,IF01,Statistique
+46056003,ST01,Statistique
+46056006,ST01,Statistique
+46056011,ST02,Statistique
+46056013,ST01,Statistique
+46057001,DQ01,Erreur de données
+46057003,IF01,Statistique
+46057004,ST02,Statistique
+46057007,ST02,Statistique
+46057024,ST02,Statistique
+46060001,DQ01,Erreur de données
+46060007,ST02,Statistique
+46060009,IF01,Statistique
+46062004,ST02,Statistique
+46062009,ST02,Statistique
+46062022,DQ01,Erreur de données
+46062024,ST02,Statistique
+46066005,ST02,Statistique
+46066005,IF01,Statistique
+46066006,ST02,Statistique
+46066006,IF01,Statistique
+46067003,DQ01,Erreur de données
+46067005,ST02,Statistique
+46067005,IF01,Statistique
+46067015,ST02,Statistique
+46067015,IF01,Statistique
+46069007,IF01,Statistique
+46071005,ST02,Statistique
+46071010,ST02,Statistique
+46071014,IF01,Statistique
+46072005,ST02,Statistique
+46076008,IF01,Statistique
+46076027,ST01,Statistique
+46077009,IF01,Statistique
+46083001,IF01,Statistique
+46086002,ST02,Statistique
+46086003,DQ01,Erreur de données
+46086005,ST02,Statistique
+46086007,ST02,Statistique
+46086010,DQ01,Erreur de données
+46086011,DQ01,Erreur de données
+46086021,ST02,Statistique
+46088009,IF01,Statistique
+46089002,IF01,Statistique
+46090013,DQ01,Erreur de données
+46090021,IF01,Statistique
+46094015,IF01,Statistique
+46095014,IF01,Statistique
+46098005,ST02,Statistique
+46099001,IF01,Statistique
+46100002,IF01,Statistique
+46107006,IF01,Statistique
+46107017,ST02,Statistique
+46107017,IF01,Statistique
+46323001,DQ01,Erreur de données
+46323002,DQ01,Erreur de données
+46323004,DQ01,Erreur de données
+46323006,DQ01,Erreur de données
+46325020,ST02,Statistique
+46325022,ST02,Statistique
+46325024,ST02,Statistique
+46325025,ST02,Statistique
+46326011,IF01,Statistique
+46327001,DQ01,Erreur de données
+46327005,IF01,Statistique
+46327006,DQ01,Erreur de données
+46327007,DQ01,Erreur de données
+46327010,DQ01,Erreur de données
+46327011,DQ01,Erreur de données
+46330001,DQ01,Erreur de données
+46330004,IF01,Statistique
+46330005,DQ01,Erreur de données
+46330006,DQ01,Erreur de données
+46330007,DQ01,Erreur de données
+46330017,DQ01,Erreur de données
+46331008,IF01,Statistique
+46332001,DQ01,Erreur de données
+46332002,DQ01,Erreur de données
+46332004,DQ01,Erreur de données
+46332006,DQ01,Erreur de données
+46332007,DQ01,Erreur de données
+46332008,DQ01,Erreur de données
+46332010,DQ01,Erreur de données
+46333018,IF01,Statistique
+46334004,DQ01,Erreur de données
+46334005,DQ01,Erreur de données
+46334006,DQ01,Erreur de données
+46334009,DQ01,Erreur de données
+46334010,DQ01,Erreur de données
+46334012,DQ01,Erreur de données
+46334015,ST01,Statistique
+46334017,DQ01,Erreur de données
+46334021,ST02,Statistique
+46334023,DQ01,Erreur de données
+46338005,IF01,Statistique
+46340002,IF01,Statistique
+46341006,ST02,Statistique
+46341020,IF01,Statistique
+46342001,DQ01,Erreur de données
+46342003,DQ01,Erreur de données
+46342004,DQ01,Erreur de données
+46342007,DQ01,Erreur de données
+46342008,DQ01,Erreur de données
+46342009,DQ01,Erreur de données
+46344021,IF01,Statistique
+46345001,DQ01,Erreur de données
+46345002,ST01,Statistique
+46345003,DQ01,Erreur de données
+46345004,DQ01,Erreur de données
+46345005,DQ01,Erreur de données
+46345006,DQ01,Erreur de données
+46345007,DQ01,Erreur de données
+46345009,DQ01,Erreur de données
+46345011,DQ01,Erreur de données
+46346002,DQ01,Erreur de données
+46346003,DQ01,Erreur de données
+46346005,DQ01,Erreur de données
+46346006,DQ01,Erreur de données
+46346007,IF01,Statistique
+46346008,DQ01,Erreur de données
+46346009,DQ01,Erreur de données
+46346010,DQ01,Erreur de données
+46346011,DQ01,Erreur de données
+46348002,DQ01,Erreur de données
+46348004,DQ01,Erreur de données
+46348010,DQ01,Erreur de données
+46348011,ST02,Statistique
+46348013,DQ01,Erreur de données
+46348014,DQ01,Erreur de données
+46348015,DQ01,Erreur de données
+46348017,DQ01,Erreur de données
+46348020,IF01,Statistique
+46351004,IF01,Statistique
+46352001,DQ01,Erreur de données
+46352002,DQ01,Erreur de données
+46352003,DQ01,Erreur de données
+46352004,DQ01,Erreur de données
+46353001,DQ01,Erreur de données
+46353004,DQ01,Erreur de données
+46353005,IF01,Statistique
+46353006,DQ01,Erreur de données
+46353007,DQ01,Erreur de données
+46355019,IF01,Statistique
+46357006,IF01,Statistique
+46359007,IF01,Statistique
+46360001,DQ01,Erreur de données
+46360003,IF01,Statistique
+46360005,DQ01,Erreur de données
+46360007,DQ01,Erreur de données
+46360008,DQ01,Erreur de données
+46360010,DQ01,Erreur de données
+46361003,IF01,Statistique
+46362004,DQ01,Erreur de données
+46362005,DQ01,Erreur de données
+46362007,DQ01,Erreur de données
+46362008,DQ01,Erreur de données
+46362011,DQ01,Erreur de données
+46363015,DQ01,Erreur de données
+46364001,DQ01,Erreur de données
+46364002,DQ01,Erreur de données
+46364003,ST02,Statistique
+46364008,DQ01,Erreur de données
+46364009,DQ01,Erreur de données
+46364010,DQ01,Erreur de données
+46364012,ST01,Statistique
+46364014,DQ01,Erreur de données
+46364018,ST02,Statistique
+46364019,DQ01,Erreur de données
+46364020,DQ01,Erreur de données
+46365001,DQ01,Erreur de données
+46365002,DQ01,Erreur de données
+46365003,DQ01,Erreur de données
+46365005,DQ01,Erreur de données
+46370001,DQ01,Erreur de données
+46370002,DQ01,Erreur de données
+46370005,DQ01,Erreur de données
+46370007,DQ01,Erreur de données
+46370010,DQ01,Erreur de données
+46370011,DQ01,Erreur de données
+46370012,DQ01,Erreur de données
+46370015,DQ01,Erreur de données
+46372001,DQ01,Erreur de données
+46372003,DQ01,Erreur de données
+46372005,DQ01,Erreur de données
+46372006,DQ01,Erreur de données
+46372007,DQ01,Erreur de données
+46372008,DQ01,Erreur de données
+46372012,DQ01,Erreur de données
+46372014,DQ01,Erreur de données
+46374002,DQ01,Erreur de données
+46374003,DQ01,Erreur de données
+46374004,DQ01,Erreur de données
+46374005,IF01,Statistique
+46374008,DQ01,Erreur de données
+46374010,DQ01,Erreur de données
+46377007,IF01,Statistique
+46379002,DQ01,Erreur de données
+46379004,DQ01,Erreur de données
+46379005,IF01,Statistique
+46379006,DQ01,Erreur de données
+46379007,DQ01,Erreur de données
+46380002,DQ01,Erreur de données
+46380005,DQ01,Erreur de données
+46380006,DQ01,Erreur de données
+46380007,ST01,Statistique
+46380012,DQ01,Erreur de données
+46380014,DQ01,Erreur de données
+46380017,DQ01,Erreur de données
+46380019,DQ01,Erreur de données
+46380020,DQ01,Erreur de données
+46383001,DQ01,Erreur de données
+46383002,DQ01,Erreur de données
+46383006,DQ01,Erreur de données
+46383007,DQ01,Erreur de données
+46383008,DQ01,Erreur de données
+46383009,DQ01,Erreur de données
+46384003,DQ01,Erreur de données
+46384004,DQ01,Erreur de données
+46384006,IF01,Statistique
+46384009,DQ01,Erreur de données
+46384010,DQ01,Erreur de données
+46384014,DQ01,Erreur de données
+46384015,DQ01,Erreur de données
+46385006,DQ01,Erreur de données
+46385024,ST02,Statistique
+46385031,IF01,Statistique
+46385032,ST02,Statistique
+46385032,IF01,Statistique
+46386002,DQ01,Erreur de données
+46386005,DQ01,Erreur de données
+46386007,DQ01,Erreur de données
+46386008,DQ01,Erreur de données
+46388002,IF01,Statistique
+46389001,DQ01,Erreur de données
+46604031,DQ01,Erreur de données
+46604032,DQ01,Erreur de données
+46604033,IF01,Statistique
+46604034,DQ01,Erreur de données
+46604036,DQ01,Erreur de données
+46604037,DQ01,Erreur de données
+46605012,DQ01,Erreur de données
+46605014,DQ01,Erreur de données
+46605016,DQ01,Erreur de données
+46607003,DQ01,Erreur de données
+46607004,ST02,Statistique
+46607004,IF01,Statistique
+46607007,ST02,Statistique
+46607011,ST02,Statistique
+46607021,ST02,Statistique
+46607021,IF01,Statistique
+46607023,DQ01,Erreur de données
+46607026,DQ01,Erreur de données
+46607029,DQ01,Erreur de données
+46607033,DQ01,Erreur de données
+46607043,DQ01,Erreur de données
+46608016,DQ01,Erreur de données
+46608026,ST02,Statistique
+46608026,IF01,Statistique
+46608030,DQ01,Erreur de données
+46608034,DQ01,Erreur de données
+46608036,DQ01,Erreur de données
+46608040,DQ01,Erreur de données
+46608043,ST02,Statistique
+46608044,DQ01,Erreur de données
+46608051,DQ01,Erreur de données
+46610001,DQ01,Erreur de données
+46610010,DQ01,Erreur de données
+46611011,DQ01,Erreur de données
+46611012,DQ01,Erreur de données
+46611016,DQ01,Erreur de données
+46611022,DQ01,Erreur de données
+46611023,ST02,Statistique
+46611023,IF01,Statistique
+46611030,ST02,Statistique
+46611032,IF01,Statistique
+46611037,DQ01,Erreur de données
+46611038,DQ01,Erreur de données
+46614005,ST02,Statistique
+46614005,IF01,Statistique
+46614009,DQ01,Erreur de données
+46614010,DQ01,Erreur de données
+46614011,DQ01,Erreur de données
+46614020,DQ01,Erreur de données
+46614034,IF01,Statistique
+46614036,DQ01,Erreur de données
+46614039,DQ01,Erreur de données
+46614060,IF01,Statistique
+46616002,DQ01,Erreur de données
+46616004,DQ01,Erreur de données
+46616008,DQ01,Erreur de données
+46616009,DQ01,Erreur de données
+46616018,DQ01,Erreur de données
+46616020,DQ01,Erreur de données
+46616021,DQ01,Erreur de données
+46616024,DQ01,Erreur de données
+46616031,DQ01,Erreur de données
+46616037,DQ01,Erreur de données
+46616038,DQ01,Erreur de données
+46616039,DQ01,Erreur de données
+46616041,DQ01,Erreur de données
+46616043,DQ01,Erreur de données
+46616050,ST02,Statistique
+46616052,ST02,Statistique
+46616058,ST02,Statistique
+46616060,DQ01,Erreur de données
+46616062,ST02,Statistique
+46617005,DQ01,Erreur de données
+46620005,DQ01,Erreur de données
+46620015,DQ01,Erreur de données
+46620023,DQ01,Erreur de données
+46620038,DQ01,Erreur de données
+46620039,DQ01,Erreur de données
+46621008,DQ01,Erreur de données
+46622006,DQ01,Erreur de données
+46622009,DQ01,Erreur de données
+46624002,DQ01,Erreur de données
+46624011,ST02,Statistique
+46625008,DQ01,Erreur de données
+46625016,DQ01,Erreur de données
+46625019,DQ01,Erreur de données
+46625030,DQ01,Erreur de données
+46625038,DQ01,Erreur de données
+46625043,DQ01,Erreur de données
+46625049,DQ01,Erreur de données
+46626009,DQ01,Erreur de données
+46626014,DQ01,Erreur de données
+46626030,DQ01,Erreur de données
+46626031,DQ01,Erreur de données
+46626035,DQ01,Erreur de données
+46627006,DQ01,Erreur de données
+46627008,DQ01,Erreur de données
+46627019,DQ01,Erreur de données
+46629014,DQ01,Erreur de données
+46629016,ST02,Statistique
+46629018,ST02,Statistique
+46629019,ST02,Statistique
+46629026,DQ01,Erreur de données
+46630009,DQ01,Erreur de données
+46630010,DQ01,Erreur de données
+46630027,DQ01,Erreur de données
+46630029,DQ01,Erreur de données
+46630036,ST02,Statistique
+46630036,IF01,Statistique
+46631003,DQ01,Erreur de données
+46631004,DQ01,Erreur de données
+46631005,DQ01,Erreur de données
+46631015,DQ01,Erreur de données
+46633005,ST02,Statistique
+46633016,DQ01,Erreur de données
+46633025,DQ01,Erreur de données
+46633026,DQ01,Erreur de données
+46633035,DQ01,Erreur de données
+46633036,DQ01,Erreur de données
+46633038,DQ01,Erreur de données
+46633041,DQ01,Erreur de données
+46634002,DQ01,Erreur de données
+46638006,DQ01,Erreur de données
+46638009,DQ01,Erreur de données
+46638018,DQ01,Erreur de données
+46638020,ST02,Statistique
+46638029,IF01,Statistique
+46638040,DQ01,Erreur de données
+46639005,DQ01,Erreur de données
+46639006,DQ01,Erreur de données
+46639008,DQ01,Erreur de données
+46639011,DQ01,Erreur de données
+46639016,DQ01,Erreur de données
+46642002,ST02,Statistique
+46642003,ST02,Statistique
+46642007,DQ01,Erreur de données
+46642035,ST02,Statistique
+46643013,DQ01,Erreur de données
+46643016,DQ01,Erreur de données
+46643019,DQ01,Erreur de données
+46643030,DQ01,Erreur de données
+46643032,DQ01,Erreur de données
+46643040,IF01,Statistique
+46643041,DQ01,Erreur de données
+46643042,ST02,Statistique
+46645002,ST02,Statistique
+46645002,IF01,Statistique
+46645009,ST02,Statistique
+46645010,ST02,Statistique
+46645012,ST02,Statistique
+46645014,DQ01,Erreur de données
+46645017,DQ01,Erreur de données
+46645022,ST02,Statistique
+46645022,IF01,Statistique
+46645026,ST02,Statistique
+46645029,ST02,Statistique
+46645031,ST02,Statistique
+46645031,IF01,Statistique
+46646002,DQ01,Erreur de données
+46647004,DQ01,Erreur de données
+46647006,ST02,Statistique
+46647012,DQ01,Erreur de données
+46647017,DQ01,Erreur de données
+46647018,ST02,Statistique
+46647018,IF01,Statistique
+46647019,DQ01,Erreur de données
+46647020,DQ01,Erreur de données
+46647040,DQ01,Erreur de données
+46648003,DQ01,Erreur de données
+46648016,DQ01,Erreur de données
+46648024,DQ01,Erreur de données
+46648025,DQ01,Erreur de données
+46648031,IF01,Statistique
+46648032,DQ01,Erreur de données
+46648050,DQ01,Erreur de données
+46649008,DQ01,Erreur de données
+46649013,DQ01,Erreur de données
+46649017,IF01,Statistique
+46649020,DQ01,Erreur de données
+46650003,DQ01,Erreur de données
+46651010,DQ01,Erreur de données
+46652012,ST02,Statistique
+46652015,DQ01,Erreur de données
+46652016,IF01,Statistique
+46652026,DQ01,Erreur de données
+46652027,DQ01,Erreur de données
+46652029,DQ01,Erreur de données
+46652034,DQ01,Erreur de données
+46652037,DQ01,Erreur de données
+46652042,IF01,Statistique
+46654006,DQ01,Erreur de données
+46654010,DQ01,Erreur de données
+46654014,DQ01,Erreur de données
+46654018,DQ01,Erreur de données
+46655032,IF01,Statistique
+46656001,DQ01,Erreur de données
+46657006,DQ01,Erreur de données
+46657009,DQ01,Erreur de données
+46657011,DQ01,Erreur de données
+46657017,DQ01,Erreur de données
+46657026,DQ01,Erreur de données
+46657030,DQ01,Erreur de données
+46657035,ST02,Statistique
+46657035,IF01,Statistique
+46657039,DQ01,Erreur de données
+46657054,DQ01,Erreur de données
+46657056,DQ01,Erreur de données
+46658002,DQ01,Erreur de données
+46660009,ST02,Statistique
+46660016,DQ01,Erreur de données
+46660025,DQ01,Erreur de données
+46660027,DQ01,Erreur de données
+46660032,DQ01,Erreur de données
+46660037,ST02,Statistique
+46662005,ST02,Statistique
+46662020,DQ01,Erreur de données
+46662037,DQ01,Erreur de données
+46662038,DQ01,Erreur de données
+46662039,DQ01,Erreur de données
+46662041,DQ01,Erreur de données
+46662042,DQ01,Erreur de données
+46662049,ST02,Statistique
+46662053,DQ01,Erreur de données
+46663002,DQ01,Erreur de données
+46663006,DQ01,Erreur de données
+46663018,DQ01,Erreur de données
+46664009,DQ01,Erreur de données
+46664016,DQ01,Erreur de données
+46664018,DQ01,Erreur de données
+46664022,DQ01,Erreur de données
+46666001,DQ01,Erreur de données
+46666002,DQ01,Erreur de données
+46666007,ST02,Statistique
+46666013,ST02,Statistique
+46666016,DQ01,Erreur de données
+46666034,ST02,Statistique
+46666042,DQ01,Erreur de données
+46666053,DQ01,Erreur de données
+46667001,DQ01,Erreur de données
+46667008,DQ01,Erreur de données
+46667012,DQ01,Erreur de données
+46667014,ST02,Statistique
+46668007,DQ01,Erreur de données
+46668018,DQ01,Erreur de données
+46668022,DQ01,Erreur de données
+46668024,DQ01,Erreur de données
+46668038,ST02,Statistique
+46668038,IF01,Statistique
+46668044,DQ01,Erreur de données
+46668045,DQ01,Erreur de données
+46668047,DQ01,Erreur de données
+46668049,DQ01,Erreur de données
+46669001,DQ01,Erreur de données
+46669003,DQ01,Erreur de données
+46669005,DQ01,Erreur de données
+46669025,ST02,Statistique
+46669036,DQ01,Erreur de données
+46669042,DQ01,Erreur de données
+46669046,DQ01,Erreur de données
+46671003,ST02,Statistique
+46671007,DQ01,Erreur de données
+46671009,IF01,Statistique
+46671016,DQ01,Erreur de données
+46671035,DQ01,Erreur de données
+46671037,IF01,Statistique
+46671041,DQ01,Erreur de données
+46671042,DQ01,Erreur de données
+46671043,DQ01,Erreur de données
+46671044,DQ01,Erreur de données
+46671047,DQ01,Erreur de données
+46672001,DQ01,Erreur de données
+46672002,DQ01,Erreur de données
+46672007,ST02,Statistique
+46672009,DQ01,Erreur de données
+46672010,DQ01,Erreur de données
+46672020,IF01,Statistique
+46672023,DQ01,Erreur de données
+46672027,DQ01,Erreur de données
+46672028,DQ01,Erreur de données
+46672031,DQ01,Erreur de données
+46672034,DQ01,Erreur de données
+46672043,DQ01,Erreur de données
+46672047,ST02,Statistique
+46672051,ST02,Statistique
+46672051,IF01,Statistique
+46673003,IF01,Statistique
+46673005,DQ01,Erreur de données
+46673015,DQ01,Erreur de données
+46673020,DQ01,Erreur de données
+46673025,DQ01,Erreur de données
+46673031,DQ01,Erreur de données
+46675003,DQ01,Erreur de données
+46675005,DQ01,Erreur de données
+46675007,DQ01,Erreur de données
+46675011,DQ01,Erreur de données
+46675014,DQ01,Erreur de données
+46675015,IF01,Statistique
+46930006,DQ01,Erreur de données
+46931010,ST02,Statistique
+46933025,DQ01,Erreur de données
+46936001,IF01,Statistique
+46936014,DQ01,Erreur de données
+46938029,ST02,Statistique
+46940007,DQ01,Erreur de données
+46940027,IF01,Statistique
+46940044,DQ01,Erreur de données
+46942014,IF01,Statistique
+46943013,DQ01,Erreur de données
+46944009,ST02,Statistique
+46944011,ST02,Statistique
+46944011,IF01,Statistique
+46944020,DQ01,Erreur de données
+46944027,DQ01,Erreur de données
+46947005,DQ01,Erreur de données
+46947012,DQ01,Erreur de données
+46948011,DQ01,Erreur de données
+46953001,ST02,Statistique
+46953009,DQ01,Erreur de données
+46953014,DQ01,Erreur de données
+46953016,ST02,Statistique
+46953016,IF01,Statistique
+46953025,ST02,Statistique
+46953027,DQ01,Erreur de données
+46953029,DQ01,Erreur de données
+46953033,DQ01,Erreur de données
+46953034,IF01,Statistique
+46953035,ST02,Statistique
+46953041,ST02,Statistique
+46953042,DQ01,Erreur de données
+46956008,DQ01,Erreur de données
+46957003,IF01,Statistique
+46957006,ST02,Statistique
+46957012,ST02,Statistique
+46957017,DQ01,Erreur de données
+46957020,DQ01,Erreur de données
+46957023,DQ01,Erreur de données
+46957031,DQ01,Erreur de données
+46957033,ST02,Statistique
+46957037,ST02,Statistique
+46957039,ST02,Statistique
+46957039,IF01,Statistique
+46957040,DQ01,Erreur de données
+46957045,ST02,Statistique
+46957047,DQ01,Erreur de données
+46957048,ST02,Statistique
+46957048,IF01,Statistique
+46959017,ST02,Statistique
+46959042,IF01,Statistique
+46959055,DQ01,Erreur de données
+46960008,DQ01,Erreur de données
+46964032,ST02,Statistique
+46964039,DQ01,Erreur de données
+46964049,IF01,Statistique
+46964052,DQ01,Erreur de données
+46965009,DQ01,Erreur de données
+46966019,DQ01,Erreur de données
+46967001,DQ01,Erreur de données
+46967029,IF01,Statistique
+46967048,DQ01,Erreur de données
+46968003,DQ01,Erreur de données
+46971004,DQ01,Erreur de données
+46972029,IF01,Statistique
+46974001,ST02,Statistique
+46974001,IF01,Statistique
+46974006,ST02,Statistique
+46974015,DQ01,Erreur de données
+46974025,DQ01,Erreur de données
+46974040,DQ01,Erreur de données
+46974053,DQ01,Erreur de données
+46976003,IF01,Statistique
+46978001,DQ01,Erreur de données
+46980012,DQ01,Erreur de données
+46981010,DQ01,Erreur de données
+46981020,ST02,Statistique
+46981023,DQ01,Erreur de données
+46981029,DQ01,Erreur de données
+46981030,ST02,Statistique
+46981032,ST02,Statistique
+46981033,DQ01,Erreur de données
+46981040,DQ01,Erreur de données
+46981042,DQ01,Erreur de données
+46981043,ST02,Statistique
+46981047,ST02,Statistique
+46981057,DQ01,Erreur de données
+46981058,ST02,Statistique
+46981058,IF01,Statistique
+46983009,DQ01,Erreur de données
+46984005,IF01,Statistique
+46986007,DQ01,Erreur de données
+46987002,ST02,Statistique
+46987002,IF01,Statistique
+46987009,ST02,Statistique
+46987010,DQ01,Erreur de données
+46987029,DQ01,Erreur de données
+46987031,DQ01,Erreur de données
+46987036,DQ01,Erreur de données
+46987038,DQ01,Erreur de données
+46987039,DQ01,Erreur de données
+46987046,ST02,Statistique
+46987048,ST02,Statistique
+46987050,ST02,Statistique
+46987055,DQ01,Erreur de données
+46988011,ST02,Statistique
+46988012,ST02,Statistique
+46988029,DQ01,Erreur de données
+46988043,IF01,Statistique
+46988050,IF01,Statistique
+46992006,DQ01,Erreur de données
+46993002,DQ01,Erreur de données
+46993018,DQ01,Erreur de données
+46993035,DQ01,Erreur de données
+46993040,DQ01,Erreur de données
+46993052,DQ01,Erreur de données
+46994023,DQ01,Erreur de données
+46995001,DQ01,Erreur de données
+46996010,DQ01,Erreur de données
+46997006,DQ01,Erreur de données
+46997009,DQ01,Erreur de données
+46997013,DQ01,Erreur de données
+46997017,DQ01,Erreur de données
+47001015,ST02,Statistique
+47001025,DQ01,Erreur de données
+47001031,ST02,Statistique
+47001034,ST02,Statistique
+47001039,ST02,Statistique
+47004004,DQ01,Erreur de données
+47004007,DQ01,Erreur de données
+47004019,DQ01,Erreur de données
+47004026,IF01,Statistique
+47004044,DQ01,Erreur de données
+47006018,DQ01,Erreur de données
+47006028,DQ01,Erreur de données
+47008016,DQ01,Erreur de données
+47008018,DQ01,Erreur de données
+47008030,DQ01,Erreur de données
+47009012,DQ01,Erreur de données
+47011014,DQ01,Erreur de données
+47012004,DQ01,Erreur de données
+47012005,DQ01,Erreur de données
+47012010,DQ01,Erreur de données
+47012025,DQ01,Erreur de données
+47012027,DQ01,Erreur de données
+47012037,DQ01,Erreur de données
+47018016,ST02,Statistique
+47018019,ST02,Statistique
+47018032,DQ01,Erreur de données
+47018039,ST02,Statistique
+47021001,IF01,Statistique
+47027018,ST02,Statistique
+47027039,ST02,Statistique
+47027044,ST02,Statistique
+47027045,DQ01,Erreur de données
+47027054,ST02,Statistique
+47028012,IF01,Statistique
+47028028,DQ01,Erreur de données
+47031014,DQ01,Erreur de données
+47031028,DQ01,Erreur de données
+47031035,IF01,Statistique
+47032007,IF01,Statistique
+47032008,DQ01,Erreur de données
+47033006,ST02,Statistique
+47033042,DQ01,Erreur de données
+47033046,ST02,Statistique
+47033051,DQ01,Erreur de données
+47033056,IF01,Statistique
+47034001,ST02,Statistique
+47034036,DQ01,Erreur de données
+47037014,DQ01,Erreur de données
+47037027,DQ01,Erreur de données
+47037046,ST02,Statistique
+47037048,DQ01,Erreur de données
+47039020,DQ01,Erreur de données
+47040008,DQ01,Erreur de données
+47040011,IF01,Statistique
+47041009,ST02,Statistique
+47041012,ST02,Statistique
+47041024,DQ01,Erreur de données
+47041030,ST02,Statistique
+47041046,IF01,Statistique
+47042020,DQ01,Erreur de données
+47042030,DQ01,Erreur de données
+47042033,DQ01,Erreur de données
+47042049,ST02,Statistique
+47045010,ST02,Statistique
+47045012,ST02,Statistique
+47045012,IF01,Statistique
+47045028,DQ01,Erreur de données
+47045032,DQ01,Erreur de données
+47045034,DQ01,Erreur de données
+47052001,ST02,Statistique
+47052011,ST02,Statistique
+47052018,ST02,Statistique
+47054023,DQ01,Erreur de données
+47055004,DQ01,Erreur de données
+47055014,IF01,Statistique
+47055015,DQ01,Erreur de données
+47055034,DQ01,Erreur de données
+47055039,DQ01,Erreur de données
+47061002,IF01,Statistique
+47061010,DQ01,Erreur de données
+47062002,DQ01,Erreur de données
+47065013,DQ01,Erreur de données
+47065018,DQ01,Erreur de données
+47065026,IF01,Statistique
+47066013,DQ01,Erreur de données
+47067004,ST02,Statistique
+47067014,DQ01,Erreur de données
+47067019,DQ01,Erreur de données
+47067023,IF01,Statistique
+47352016,DQ01,Erreur de données
+47352020,DQ01,Erreur de données
+47353006,DQ01,Erreur de données
+47355003,ST02,Statistique
+47355013,DQ01,Erreur de données
+47355017,ST02,Statistique
+47355018,DQ01,Erreur de données
+47355030,DQ01,Erreur de données
+47355039,DQ01,Erreur de données
+47355040,DQ01,Erreur de données
+47355042,DQ01,Erreur de données
+47355051,ST02,Statistique
+47355053,DQ01,Erreur de données
+47355057,ST02,Statistique
+47355059,ST02,Statistique
+47355060,DQ01,Erreur de données
+47355062,ST02,Statistique
+47355063,IF01,Statistique
+47355064,ST02,Statistique
+47355064,IF01,Statistique
+47355066,DQ01,Erreur de données
+47355068,DQ01,Erreur de données
+47357005,IF01,Statistique
+47359004,DQ01,Erreur de données
+47359019,DQ01,Erreur de données
+47359022,IF01,Statistique
+47359023,DQ01,Erreur de données
+47359031,DQ01,Erreur de données
+47359033,DQ01,Erreur de données
+47359048,DQ01,Erreur de données
+47362006,DQ01,Erreur de données
+47365004,DQ01,Erreur de données
+47365021,ST02,Statistique
+47365027,IF01,Statistique
+47365037,DQ01,Erreur de données
+47365038,DQ01,Erreur de données
+47365039,DQ01,Erreur de données
+47365045,DQ01,Erreur de données
+47365052,DQ01,Erreur de données
+47365055,DQ01,Erreur de données
+47365057,ST02,Statistique
+47366018,DQ01,Erreur de données
+47366019,ST02,Statistique
+47366026,DQ01,Erreur de données
+47366045,DQ01,Erreur de données
+47369011,DQ01,Erreur de données
+47369014,IF01,Statistique
+47369022,ST02,Statistique
+47369025,DQ01,Erreur de données
+47369026,DQ01,Erreur de données
+47369033,DQ01,Erreur de données
+47369034,ST02,Statistique
+47369035,DQ01,Erreur de données
+47369036,DQ01,Erreur de données
+47369042,DQ01,Erreur de données
+47369048,ST02,Statistique
+47369050,DQ01,Erreur de données
+47369056,DQ01,Erreur de données
+47369057,DQ01,Erreur de données
+47374016,IF01,Statistique
+47377006,DQ01,Erreur de données
+47377033,ST02,Statistique
+47378005,DQ01,Erreur de données
+47378006,IF01,Statistique
+47380007,IF01,Statistique
+47380036,DQ01,Erreur de données
+47383011,IF01,Statistique
+47384030,ST02,Statistique
+47391021,ST02,Statistique
+47394007,DQ01,Erreur de données
+47394029,DQ01,Erreur de données
+47395001,ST02,Statistique
+47395002,DQ01,Erreur de données
+47395003,ST02,Statistique
+47395006,ST02,Statistique
+47395008,ST02,Statistique
+47395011,DQ01,Erreur de données
+47395014,DQ01,Erreur de données
+47395027,DQ01,Erreur de données
+47395029,DQ01,Erreur de données
+47395038,DQ01,Erreur de données
+47395063,ST02,Statistique
+47395064,DQ01,Erreur de données
+47397007,DQ01,Erreur de données
+47398025,ST02,Statistique
+47399018,DQ01,Erreur de données
+47400004,ST02,Statistique
+47400007,ST02,Statistique
+47400007,IF01,Statistique
+47400013,DQ01,Erreur de données
+47400015,DQ01,Erreur de données
+47400018,DQ01,Erreur de données
+47400021,ST02,Statistique
+47400024,ST02,Statistique
+47400028,DQ01,Erreur de données
+47400029,DQ01,Erreur de données
+47400032,DQ01,Erreur de données
+47400033,DQ01,Erreur de données
+47400035,DQ01,Erreur de données
+47400036,DQ01,Erreur de données
+47400037,ST02,Statistique
+47400037,IF01,Statistique
+47400044,DQ01,Erreur de données
+47400046,DQ01,Erreur de données
+47400049,DQ01,Erreur de données
+47400051,DQ01,Erreur de données
+47400052,ST02,Statistique
+47400054,DQ01,Erreur de données
+47400056,DQ01,Erreur de données
+47403003,DQ01,Erreur de données
+47403038,IF01,Statistique
+47403047,DQ01,Erreur de données
+47410020,IF01,Statistique
+47411023,DQ01,Erreur de données
+47413009,DQ01,Erreur de données
+47413030,IF01,Statistique
+47416002,ST02,Statistique
+47416006,DQ01,Erreur de données
+47416007,ST02,Statistique
+47416008,DQ01,Erreur de données
+47416012,ST02,Statistique
+47416013,DQ01,Erreur de données
+47416019,DQ01,Erreur de données
+47416022,DQ01,Erreur de données
+47416025,ST02,Statistique
+47416032,ST02,Statistique
+47416032,IF01,Statistique
+47416040,DQ01,Erreur de données
+47416042,DQ01,Erreur de données
+47416044,DQ01,Erreur de données
+47416053,DQ01,Erreur de données
+47422008,DQ01,Erreur de données
+47422034,DQ01,Erreur de données
+47422046,DQ01,Erreur de données
+47422050,DQ01,Erreur de données
+47427021,DQ01,Erreur de données
+47432004,IF01,Statistique
+47434012,DQ01,Erreur de données
+47435021,DQ01,Erreur de données
+47435030,DQ01,Erreur de données
+47435036,DQ01,Erreur de données
+47435041,ST02,Statistique
+47435052,DQ01,Erreur de données
+47438020,ST02,Statistique
+47439003,DQ01,Erreur de données
+47439015,IF01,Statistique
+47439022,DQ01,Erreur de données
+47439047,ST02,Statistique
+47439048,ST02,Statistique
+47440006,IF01,Statistique
+47441001,DQ01,Erreur de données
+47441003,DQ01,Erreur de données
+47441007,ST02,Statistique
+47441007,IF01,Statistique
+47441008,DQ01,Erreur de données
+47441030,ST02,Statistique
+47441034,IF01,Statistique
+47441035,ST02,Statistique
+47443010,IF01,Statistique
+47444008,IF01,Statistique
+47450007,DQ01,Erreur de données
+47450008,DQ01,Erreur de données
+47450012,DQ01,Erreur de données
+47450033,ST02,Statistique
+47450056,IF01,Statistique
+47451001,DQ01,Erreur de données
+47451005,DQ01,Erreur de données
+47451009,DQ01,Erreur de données
+47451016,DQ01,Erreur de données
+47451022,DQ01,Erreur de données
+47451024,DQ01,Erreur de données
+47451025,ST02,Statistique
+47451027,DQ01,Erreur de données
+47454003,DQ01,Erreur de données
+47454035,IF01,Statistique
+47454036,DQ01,Erreur de données
+47454037,DQ01,Erreur de données
+47455030,ST02,Statistique
+47455032,ST02,Statistique
+47455032,IF01,Statistique
+47455037,ST02,Statistique
+47456014,ST02,Statistique
+47456019,DQ01,Erreur de données
+47456032,DQ01,Erreur de données
+47458010,DQ01,Erreur de données
+47658018,ST02,Statistique
+47662024,IF01,Statistique
+47662035,DQ01,Erreur de données
+47663001,DQ01,Erreur de données
+47663014,ST02,Statistique
+47663020,ST02,Statistique
+47663030,ST02,Statistique
+47663032,DQ01,Erreur de données
+47664006,DQ01,Erreur de données
+47666003,ST02,Statistique
+47666012,DQ01,Erreur de données
+47666016,IF01,Statistique
+47666017,DQ01,Erreur de données
+47668019,IF01,Statistique
+47668046,IF01,Statistique
+47670005,IF01,Statistique
+47670030,DQ01,Erreur de données
+47670031,ST02,Statistique
+47670039,IF01,Statistique
+47670044,ST02,Statistique
+47670054,IF01,Statistique
+47673005,DQ01,Erreur de données
+47673020,DQ01,Erreur de données
+47677047,DQ01,Erreur de données
+47678004,IF01,Statistique
+47680024,DQ01,Erreur de données
+47681007,DQ01,Erreur de données
+47683014,ST02,Statistique
+47683023,ST02,Statistique
+47685008,ST02,Statistique
+47685022,IF01,Statistique
+47685034,DQ01,Erreur de données
+47685035,DQ01,Erreur de données
+47689002,IF01,Statistique
+47690003,IF01,Statistique
+47692004,IF01,Statistique
+47693028,DQ01,Erreur de données
+47694001,DQ01,Erreur de données
+47694005,ST02,Statistique
+47694010,ST02,Statistique
+47694015,DQ01,Erreur de données
+47694017,ST02,Statistique
+47696012,DQ01,Erreur de données
+47696022,DQ01,Erreur de données
+47696025,DQ01,Erreur de données
+47698005,DQ01,Erreur de données
+47698007,ST02,Statistique
+47698024,ST02,Statistique
+47698032,ST02,Statistique
+47700007,DQ01,Erreur de données
+47703002,IF01,Statistique
+47705010,IF01,Statistique
+47705026,DQ01,Erreur de données
+47705027,DQ01,Erreur de données
+47706023,ST02,Statistique
+47708002,DQ01,Erreur de données
+47708014,DQ01,Erreur de données
+47708029,DQ01,Erreur de données
+47708030,ST02,Statistique
+47708041,IF01,Statistique
+47708043,DQ01,Erreur de données
+47712012,IF01,Statistique
+47712014,DQ01,Erreur de données
+47712025,DQ01,Erreur de données
+47712029,DQ01,Erreur de données
+47712030,ST02,Statistique
+47714005,IF01,Statistique
+47716011,DQ01,Erreur de données
+47716024,DQ01,Erreur de données
+47716028,DQ01,Erreur de données
+47716044,IF01,Statistique
+47718010,IF01,Statistique
+47718012,IF01,Statistique
+47720024,DQ01,Erreur de données
+47720039,IF01,Statistique
+47721024,IF01,Statistique
+47721027,DQ01,Erreur de données
+47721044,DQ01,Erreur de données
+47724025,DQ01,Erreur de données
+47724038,DQ01,Erreur de données
+47724040,DQ01,Erreur de données
+47724041,ST02,Statistique
+47724046,DQ01,Erreur de données
+47725022,DQ01,Erreur de données
+47726013,IF01,Statistique
+47726016,DQ01,Erreur de données
+47726028,DQ01,Erreur de données
+47726032,IF01,Statistique
+47962008,IF01,Statistique
+47970005,DQ01,Erreur de données
+47970015,ST02,Statistique
+47970024,ST02,Statistique
+47970024,IF01,Statistique
+47973038,IF01,Statistique
+47973041,IF01,Statistique
+47975020,IF01,Statistique
+47976008,DQ01,Erreur de données
+47979008,IF01,Statistique
+47980001,DQ01,Erreur de données
+47980025,DQ01,Erreur de données
+47984004,IF01,Statistique
+47986003,ST02,Statistique
+47986029,ST02,Statistique
+47986031,DQ01,Erreur de données
+47986043,ST02,Statistique
+47986049,ST02,Statistique
+47988003,ST02,Statistique
+47988045,ST02,Statistique
+47990016,ST02,Statistique
+47990027,ST02,Statistique
+47991015,DQ01,Erreur de données
+47992035,IF01,Statistique
+47995010,IF01,Statistique
+47996020,ST02,Statistique
+47997007,DQ01,Erreur de données
+47999019,ST02,Statistique
+48001005,DQ01,Erreur de données
+48005012,IF01,Statistique
+48005028,DQ01,Erreur de données
+48006005,ST02,Statistique
+48009008,IF01,Statistique
+48010010,IF01,Statistique
+48010012,ST02,Statistique
+48010012,IF01,Statistique
+48010017,DQ01,Erreur de données
+48011001,ST02,Statistique
+48012018,IF01,Statistique
+48012050,IF01,Statistique
+48015005,IF01,Statistique
+48016034,IF01,Statistique
+48017033,IF01,Statistique
+48017036,DQ01,Erreur de données
+48017039,DQ01,Erreur de données
+48018017,ST02,Statistique
+48023003,DQ01,Erreur de données
+48028025,DQ01,Erreur de données
+48028036,IF01,Statistique
+48031002,IF01,Statistique
+48031025,DQ01,Erreur de données
+48033011,DQ01,Erreur de données
+48033024,DQ01,Erreur de données
+48033035,DQ01,Erreur de données
+48033043,DQ01,Erreur de données
+48036008,ST02,Statistique
+48036011,DQ01,Erreur de données
+48036016,DQ01,Erreur de données
+48036030,DQ01,Erreur de données
+48037011,IF01,Statistique
+48038001,IF01,Statistique
+48038004,DQ01,Erreur de données
+48041008,IF01,Statistique
+48043010,ST02,Statistique
+48046004,IF01,Statistique
+48047001,IF01,Statistique
+48048008,IF01,Statistique
+48048039,IF01,Statistique
+48048049,ST02,Statistique
+48049009,IF01,Statistique
+48049028,DQ01,Erreur de données
+48052008,ST02,Statistique
+48057002,ST02,Statistique
+48063004,IF01,Statistique
+48065029,IF01,Statistique
+48065032,ST02,Statistique
+48065035,ST02,Statistique
+48065045,ST02,Statistique
+48066013,DQ01,Erreur de données
+48068006,IF01,Statistique
+48069007,ST02,Statistique
+48069034,DQ01,Erreur de données
+48075010,IF01,Statistique
+48076014,DQ01,Erreur de données
+48076024,ST02,Statistique
+48076029,DQ01,Erreur de données
+48077017,DQ01,Erreur de données
+48077033,ST02,Statistique
+48077036,DQ01,Erreur de données
+48077040,IF01,Statistique
+48083004,IF01,Statistique
+48084007,IF01,Statistique
+48089010,DQ01,Erreur de données
+48089038,DQ01,Erreur de données
+48090004,IF01,Statistique
+48292018,DQ01,Erreur de données
+48293021,DQ01,Erreur de données
+48295010,ST02,Statistique
+48295014,DQ01,Erreur de données
+48295015,ST02,Statistique
+48295017,DQ01,Erreur de données
+48295025,DQ01,Erreur de données
+48295029,DQ01,Erreur de données
+48295031,DQ01,Erreur de données
+48295035,DQ01,Erreur de données
+48295039,DQ01,Erreur de données
+48295042,DQ01,Erreur de données
+48295047,DQ01,Erreur de données
+48295049,DQ01,Erreur de données
+48295050,ST02,Statistique
+48295056,DQ01,Erreur de données
+48296003,IF01,Statistique
+48299002,IF01,Statistique
+48299022,DQ01,Erreur de données
+48306004,DQ01,Erreur de données
+48306006,DQ01,Erreur de données
+48306017,DQ01,Erreur de données
+48307009,DQ01,Erreur de données
+48307040,ST02,Statistique
+48307044,DQ01,Erreur de données
+48307046,IF01,Statistique
+48307049,DQ01,Erreur de données
+48308007,IF01,Statistique
+48310005,IF01,Statistique
+48311006,IF01,Statistique
+48311010,DQ01,Erreur de données
+48311019,ST02,Statistique
+48311020,DQ01,Erreur de données
+48311034,DQ01,Erreur de données
+48313007,IF01,Statistique
+48313010,DQ01,Erreur de données
+48317011,IF01,Statistique
+48318020,IF01,Statistique
+48318030,DQ01,Erreur de données
+48320004,IF01,Statistique
+48321003,DQ01,Erreur de données
+48321004,IF01,Statistique
+48321017,DQ01,Erreur de données
+48323002,IF01,Statistique
+48332005,IF01,Statistique
+48333016,DQ01,Erreur de données
+48336006,DQ01,Erreur de données
+48336015,ST02,Statistique
+48336019,IF01,Statistique
+48336029,DQ01,Erreur de données
+48336039,IF01,Statistique
+48336042,DQ01,Erreur de données
+48336044,ST02,Statistique
+48336048,DQ01,Erreur de données
+48336049,ST02,Statistique
+48336053,DQ01,Erreur de données
+48338004,IF01,Statistique
+48340007,DQ01,Erreur de données
+48341001,DQ01,Erreur de données
+48341019,DQ01,Erreur de données
+48341023,DQ01,Erreur de données
+48341024,DQ01,Erreur de données
+48341028,DQ01,Erreur de données
+48341032,ST02,Statistique
+48341036,ST02,Statistique
+48341037,DQ01,Erreur de données
+48341040,IF01,Statistique
+48341041,ST02,Statistique
+48341044,IF01,Statistique
+48347022,IF01,Statistique
+48350018,DQ01,Erreur de données
+48351025,DQ01,Erreur de données
+48355002,IF01,Statistique
+48357002,IF01,Statistique
+48359019,DQ01,Erreur de données
+48359020,DQ01,Erreur de données
+48359031,ST02,Statistique
+48359047,IF01,Statistique
+48363029,DQ01,Erreur de données
+48363032,DQ01,Erreur de données
+48363040,ST02,Statistique
+48375027,IF01,Statistique
+48375041,DQ01,Erreur de données
+48378011,DQ01,Erreur de données
+48378012,DQ01,Erreur de données
+48378031,DQ01,Erreur de données
+48381006,IF01,Statistique
+48384001,ST02,Statistique
+48384023,ST02,Statistique
+48386015,IF01,Statistique
+48389002,ST02,Statistique
+48389021,ST02,Statistique
+48392002,DQ01,Erreur de données
+48393036,ST02,Statistique
+48730019,DQ01,Erreur de données
+48739004,DQ01,Erreur de données
+48740010,ST02,Statistique
+48744002,DQ01,Erreur de données
+48745005,IF01,Statistique
+48746001,ST02,Statistique
+48746018,DQ01,Erreur de données
+48746020,ST02,Statistique
+48750001,IF01,Statistique
+48750017,DQ01,Erreur de données
+48754035,IF01,Statistique
+48755014,DQ01,Erreur de données
+48755017,IF01,Statistique
+48757005,DQ01,Erreur de données
+48757015,ST02,Statistique
+48757015,IF01,Statistique
+48757016,ST02,Statistique
+48757016,IF01,Statistique
+48757020,ST02,Statistique
+48758032,IF01,Statistique
+48761035,IF01,Statistique
+48764004,ST02,Statistique
+48764019,IF01,Statistique
+48767003,DQ01,Erreur de données
+48769033,IF01,Statistique
+48770021,DQ01,Erreur de données
+48780007,ST02,Statistique
+48780010,DQ01,Erreur de données
+48788001,IF01,Statistique
+49053001,IF01,Statistique
+49053024,DQ01,Erreur de données
+49061002,DQ01,Erreur de données
+49076022,IF01,Statistique
+49076026,ST02,Statistique
+49092030,IF01,Statistique
+49095001,DQ01,Erreur de données
+49095010,DQ01,Erreur de données
+49095014,DQ01,Erreur de données
+49095015,ST02,Statistique
+49100010,DQ01,Erreur de données
+49100015,DQ01,Erreur de données
+49106004,ST02,Statistique
+49113019,IF01,Statistique
+49118018,ST02,Statistique
+49118030,DQ01,Erreur de données
+49123012,IF01,Statistique
+49125012,IF01,Statistique
+49127009,ST02,Statistique
+49127017,IF01,Statistique
+49132012,DQ01,Erreur de données
+49139006,IF01,Statistique
+49139020,ST02,Statistique
+49146010,DQ01,Erreur de données
+49151001,DQ01,Erreur de données
+49151005,IF01,Statistique
+49151008,DQ01,Erreur de données
+49151011,ST02,Statistique
+49151016,ST02,Statistique
+49151016,IF01,Statistique
+49157005,ST02,Statistique
+49157005,IF01,Statistique
+49157008,ST02,Statistique
+49157011,DQ01,Erreur de données
+49157015,DQ01,Erreur de données
+49158007,IF01,Statistique
+49158014,ST02,Statistique
+49166011,DQ01,Erreur de données
+49166013,DQ01,Erreur de données
+49166018,DQ01,Erreur de données
+49170003,IF01,Statistique
+49450002,IF01,Statistique
+49465004,IF01,Statistique
+49473013,DQ01,Erreur de données
+49479001,ST02,Statistique
+49479003,DQ01,Erreur de données
+49481013,DQ01,Erreur de données
+49481020,ST02,Statistique
+49481020,IF01,Statistique
+49481024,DQ01,Erreur de données
+49481031,ST02,Statistique
+49488016,IF01,Statistique
+49489002,DQ01,Erreur de données
+49490016,DQ01,Erreur de données
+49490031,DQ01,Erreur de données
+49490033,ST02,Statistique
+49495011,DQ01,Erreur de données
+49495015,IF01,Statistique
+49498002,DQ01,Erreur de données
+49498004,DQ01,Erreur de données
+49498008,IF01,Statistique
+49498012,ST02,Statistique
+49498026,ST02,Statistique
+49501016,DQ01,Erreur de données
+49502008,IF01,Statistique
+49507007,IF01,Statistique
+49509009,IF01,Statistique
+49509010,ST02,Statistique
+49513009,DQ01,Erreur de données
+49518030,IF01,Statistique
+49521022,ST02,Statistique
+49532005,IF01,Statistique
+49533034,IF01,Statistique
+49538016,IF01,Statistique
+49541027,ST02,Statistique
+49825018,DQ01,Erreur de données
+49826018,DQ01,Erreur de données
+49826024,DQ01,Erreur de données
+49826031,ST02,Statistique
+49826031,IF01,Statistique
+49826035,ST02,Statistique
+49826039,ST02,Statistique
+49827042,DQ01,Erreur de données
+49827043,DQ01,Erreur de données
+49828001,DQ01,Erreur de données
+49828023,IF01,Statistique
+49828042,ST02,Statistique
+49828046,ST02,Statistique
+49828050,ST02,Statistique
+49828056,DQ01,Erreur de données
+49831010,DQ01,Erreur de données
+49831012,ST02,Statistique
+49831012,IF01,Statistique
+49831014,DQ01,Erreur de données
+49831016,IF01,Statistique
+49831029,DQ01,Erreur de données
+49832008,DQ01,Erreur de données
+49834003,IF01,Statistique
+49836031,IF01,Statistique
+49839011,IF01,Statistique
+49841002,IF01,Statistique
+49843002,ST02,Statistique
+49843020,DQ01,Erreur de données
+49843022,IF01,Statistique
+49843025,DQ01,Erreur de données
+49843026,ST02,Statistique
+49844007,ST02,Statistique
+49844017,DQ01,Erreur de données
+49844028,DQ01,Erreur de données
+49844033,DQ01,Erreur de données
+49847002,DQ01,Erreur de données
+49848015,DQ01,Erreur de données
+49848026,DQ01,Erreur de données
+49849002,DQ01,Erreur de données
+49849010,ST02,Statistique
+49849018,DQ01,Erreur de données
+49849021,DQ01,Erreur de données
+49850005,IF01,Statistique
+49851003,DQ01,Erreur de données
+49851016,IF01,Statistique
+49851029,DQ01,Erreur de données
+49855007,ST02,Statistique
+49855019,DQ01,Erreur de données
+49855033,IF01,Statistique
+49855038,DQ01,Erreur de données
+49855039,DQ01,Erreur de données
+49856001,ST02,Statistique
+49856003,ST02,Statistique
+49856008,DQ01,Erreur de données
+49856020,DQ01,Erreur de données
+49865011,DQ01,Erreur de données
+49869009,DQ01,Erreur de données
+49870028,IF01,Statistique
+49870033,DQ01,Erreur de données
+49870035,DQ01,Erreur de données
+49870043,IF01,Statistique
+49870048,DQ01,Erreur de données
+49876016,DQ01,Erreur de données
+49876017,DQ01,Erreur de données
+49876019,IF01,Statistique
+49876020,ST02,Statistique
+49879038,DQ01,Erreur de données
+49884001,DQ01,Erreur de données
+49884002,ST02,Statistique
+49884029,DQ01,Erreur de données
+49887005,IF01,Statistique
+49890008,DQ01,Erreur de données
+49890041,ST02,Statistique
+49890045,DQ01,Erreur de données
+49891024,DQ01,Erreur de données
+49891050,DQ01,Erreur de données
+49893040,DQ01,Erreur de données
+50192011,IF01,Statistique
+50203001,ST02,Statistique
+50203006,ST02,Statistique
+50203007,DQ01,Erreur de données
+50203008,DQ01,Erreur de données
+50203012,ST02,Statistique
+50203014,DQ01,Erreur de données
+50203024,IF01,Statistique
+50206002,DQ01,Erreur de données
+50206005,DQ01,Erreur de données
+50206022,DQ01,Erreur de données
+50206027,DQ01,Erreur de données
+50208046,IF01,Statistique
+50211002,IF01,Statistique
+50212003,IF01,Statistique
+50212005,DQ01,Erreur de données
+50217009,IF01,Statistique
+50218003,IF01,Statistique
+50218024,DQ01,Erreur de données
+50218027,DQ01,Erreur de données
+50220004,ST02,Statistique
+50222004,ST02,Statistique
+50222004,IF01,Statistique
+50222005,DQ01,Erreur de données
+50222024,DQ01,Erreur de données
+50222030,DQ01,Erreur de données
+50222043,ST02,Statistique
+50222052,DQ01,Erreur de données
+50223001,IF01,Statistique
+50224005,IF01,Statistique
+50225027,ST02,Statistique
+50225032,ST02,Statistique
+50225040,ST02,Statistique
+50225046,ST02,Statistique
+50226013,DQ01,Erreur de données
+50226019,IF01,Statistique
+50226051,DQ01,Erreur de données
+50228004,IF01,Statistique
+50232004,DQ01,Erreur de données
+50232011,ST02,Statistique
+50236023,DQ01,Erreur de données
+50237003,DQ01,Erreur de données
+50237040,DQ01,Erreur de données
+50242043,IF01,Statistique
+50245011,DQ01,Erreur de données
+50245015,ST02,Statistique
+50250005,IF01,Statistique
+50252018,IF01,Statistique
+50258001,IF01,Statistique
+50259017,IF01,Statistique
+50261006,IF01,Statistique
+50269007,IF01,Statistique
+50270001,ST02,Statistique
+50270023,DQ01,Erreur de données
+50270024,ST02,Statistique
+50270025,DQ01,Erreur de données
+50275004,IF01,Statistique
+50279003,IF01,Statistique
+50280021,DQ01,Erreur de données
+50280031,DQ01,Erreur de données
+50284013,IF01,Statistique
+50284018,DQ01,Erreur de données
+50284023,IF01,Statistique
+50284040,IF01,Statistique
+50289050,IF01,Statistique
+50292009,ST02,Statistique
+50293010,DQ01,Erreur de données
+50294010,DQ01,Erreur de données
+50294011,IF01,Statistique
+50294018,DQ01,Erreur de données
+50294033,ST02,Statistique
+50295007,DQ01,Erreur de données
+50295024,ST02,Statistique
+50295025,IF01,Statistique
+50297052,ST02,Statistique
+50301011,DQ01,Erreur de données
+50301020,ST02,Statistique
+50302009,DQ01,Erreur de données
+50306004,DQ01,Erreur de données
+50306019,IF01,Statistique
+50306027,DQ01,Erreur de données
+50310002,DQ01,Erreur de données
+50310005,ST02,Statistique
+50310006,DQ01,Erreur de données
+50310036,DQ01,Erreur de données
+50311002,DQ01,Erreur de données
+50311025,IF01,Statistique
+50311038,IF01,Statistique
+50312017,ST02,Statistique
+50312028,DQ01,Erreur de données
+50312032,DQ01,Erreur de données
+50312035,ST02,Statistique
+50313029,IF01,Statistique
+50314004,IF01,Statistique
+50322011,ST02,Statistique
+50322012,DQ01,Erreur de données
+50322019,ST02,Statistique
+50662010,DQ01,Erreur de données
+50663006,ST02,Statistique
+50663008,DQ01,Erreur de données
+50663011,DQ01,Erreur de données
+50663012,DQ01,Erreur de données
+50663014,DQ01,Erreur de données
+50663017,DQ01,Erreur de données
+50663018,ST02,Statistique
+50663019,ST02,Statistique
+50663022,DQ01,Erreur de données
+50663023,DQ01,Erreur de données
+50663025,ST02,Statistique
+50663028,DQ01,Erreur de données
+50663029,DQ01,Erreur de données
+50663030,DQ01,Erreur de données
+50663044,DQ01,Erreur de données
+50663048,DQ01,Erreur de données
+50663052,DQ01,Erreur de données
+50663054,DQ01,Erreur de données
+50664020,IF01,Statistique
+50668005,ST02,Statistique
+50668017,ST02,Statistique
+50668022,DQ01,Erreur de données
+50668024,IF01,Statistique
+50668034,IF01,Statistique
+50668039,DQ01,Erreur de données
+50668047,DQ01,Erreur de données
+50669005,IF01,Statistique
+50672016,DQ01,Erreur de données
+50672046,ST02,Statistique
+50672051,ST02,Statistique
+50676039,DQ01,Erreur de données
+50683006,DQ01,Erreur de données
+50683020,DQ01,Erreur de données
+50683021,DQ01,Erreur de données
+50683031,DQ01,Erreur de données
+50683047,ST02,Statistique
+50683047,IF01,Statistique
+50683049,DQ01,Erreur de données
+50683050,ST02,Statistique
+50685009,IF01,Statistique
+50688003,DQ01,Erreur de données
+50688005,IF01,Statistique
+50688007,ST02,Statistique
+50688007,IF01,Statistique
+50688013,DQ01,Erreur de données
+50688015,DQ01,Erreur de données
+50688019,DQ01,Erreur de données
+50688023,DQ01,Erreur de données
+50688024,ST02,Statistique
+50688028,DQ01,Erreur de données
+50688029,IF01,Statistique
+50688031,DQ01,Erreur de données
+50688034,DQ01,Erreur de données
+50688035,DQ01,Erreur de données
+50688040,DQ01,Erreur de données
+50693015,DQ01,Erreur de données
+50693027,IF01,Statistique
+50693034,DQ01,Erreur de données
+50694030,ST02,Statistique
+50694050,ST02,Statistique
+50694050,IF01,Statistique
+50699006,IF01,Statistique
+50699013,DQ01,Erreur de données
+50700003,IF01,Statistique
+50702009,ST02,Statistique
+50703004,IF01,Statistique
+50703014,IF01,Statistique
+50703018,IF01,Statistique
+50703023,ST02,Statistique
+50703035,DQ01,Erreur de données
+50703037,ST02,Statistique
+50703044,ST02,Statistique
+50716003,DQ01,Erreur de données
+50716029,DQ01,Erreur de données
+50720016,ST02,Statistique
+50725009,IF01,Statistique
+50727003,DQ01,Erreur de données
+50727009,IF01,Statistique
+50727013,DQ01,Erreur de données
+50728004,DQ01,Erreur de données
+50728008,IF01,Statistique
+50728015,DQ01,Erreur de données
+50728018,DQ01,Erreur de données
+50738009,DQ01,Erreur de données
+50738020,DQ01,Erreur de données
+50738025,IF01,Statistique
+50738047,IF01,Statistique
+50743001,ST02,Statistique
+50743010,DQ01,Erreur de données
+50745023,DQ01,Erreur de données
+50748015,IF01,Statistique
+50748022,DQ01,Erreur de données
+50750001,IF01,Statistique
+50753017,ST02,Statistique
+50753025,ST02,Statistique
+50756026,DQ01,Erreur de données
+50756029,IF01,Statistique
+50758007,IF01,Statistique
+51081020,DQ01,Erreur de données
+51081025,DQ01,Erreur de données
+51081029,DQ01,Erreur de données
+51081040,DQ01,Erreur de données
+51081047,DQ01,Erreur de données
+51083001,DQ01,Erreur de données
+51083003,DQ01,Erreur de données
+51083006,DQ01,Erreur de données
+51083012,DQ01,Erreur de données
+51083019,DQ01,Erreur de données
+51084005,DQ01,Erreur de données
+51084008,DQ01,Erreur de données
+51084009,DQ01,Erreur de données
+51084014,DQ01,Erreur de données
+51084016,DQ01,Erreur de données
+51084019,DQ01,Erreur de données
+51084025,DQ01,Erreur de données
+51084027,DQ01,Erreur de données
+51085007,DQ01,Erreur de données
+51085009,DQ01,Erreur de données
+51085019,DQ01,Erreur de données
+51087001,DQ01,Erreur de données
+51089042,DQ01,Erreur de données
+51090005,DQ01,Erreur de données
+51090006,ST02,Statistique
+51090008,DQ01,Erreur de données
+51090028,DQ01,Erreur de données
+51090036,ST02,Statistique
+51090038,DQ01,Erreur de données
+51090039,DQ01,Erreur de données
+51090050,DQ01,Erreur de données
+51090053,DQ01,Erreur de données
+51090054,ST02,Statistique
+51090056,DQ01,Erreur de données
+51090057,DQ01,Erreur de données
+51090058,DQ01,Erreur de données
+51090065,DQ01,Erreur de données
+51091001,DQ01,Erreur de données
+51091007,DQ01,Erreur de données
+51091009,DQ01,Erreur de données
+51091011,DQ01,Erreur de données
+51092003,DQ01,Erreur de données
+51092011,DQ01,Erreur de données
+51092018,DQ01,Erreur de données
+51092019,DQ01,Erreur de données
+51092020,ST02,Statistique
+51092020,IF01,Statistique
+51092021,DQ01,Erreur de données
+51092026,DQ01,Erreur de données
+51092029,DQ01,Erreur de données
+51092030,DQ01,Erreur de données
+51092034,DQ01,Erreur de données
+51092043,DQ01,Erreur de données
+51092045,DQ01,Erreur de données
+51094001,DQ01,Erreur de données
+51094002,DQ01,Erreur de données
+51094003,DQ01,Erreur de données
+51096008,DQ01,Erreur de données
+51096011,ST02,Statistique
+51096018,DQ01,Erreur de données
+51096020,ST02,Statistique
+51099002,DQ01,Erreur de données
+51099004,DQ01,Erreur de données
+51099007,DQ01,Erreur de données
+51099008,DQ01,Erreur de données
+51101017,DQ01,Erreur de données
+51101024,DQ01,Erreur de données
+51101028,DQ01,Erreur de données
+51101038,DQ01,Erreur de données
+51101040,DQ01,Erreur de données
+51101042,DQ01,Erreur de données
+51104020,DQ01,Erreur de données
+51104033,DQ01,Erreur de données
+51104036,DQ01,Erreur de données
+51105002,ST02,Statistique
+51105009,DQ01,Erreur de données
+51106002,DQ01,Erreur de données
+51106007,ST02,Statistique
+51106008,DQ01,Erreur de données
+51106010,DQ01,Erreur de données
+51106018,DQ01,Erreur de données
+51106020,DQ01,Erreur de données
+51106024,DQ01,Erreur de données
+51106025,DQ01,Erreur de données
+51106026,DQ01,Erreur de données
+51106027,DQ01,Erreur de données
+51106028,DQ01,Erreur de données
+51106029,DQ01,Erreur de données
+51106030,DQ01,Erreur de données
+51106034,DQ01,Erreur de données
+51106035,DQ01,Erreur de données
+51108008,DQ01,Erreur de données
+51108022,DQ01,Erreur de données
+51108024,DQ01,Erreur de données
+51108033,DQ01,Erreur de données
+51108040,DQ01,Erreur de données
+51109002,DQ01,Erreur de données
+51109004,DQ01,Erreur de données
+51109005,DQ01,Erreur de données
+51109006,DQ01,Erreur de données
+51109010,DQ01,Erreur de données
+51109012,DQ01,Erreur de données
+51109014,DQ01,Erreur de données
+51109015,DQ01,Erreur de données
+51109016,DQ01,Erreur de données
+51109017,DQ01,Erreur de données
+51109020,DQ01,Erreur de données
+51109021,DQ01,Erreur de données
+51109025,DQ01,Erreur de données
+51109027,DQ01,Erreur de données
+51109029,DQ01,Erreur de données
+51109032,ST02,Statistique
+51109037,DQ01,Erreur de données
+51109039,ST02,Statistique
+51109044,DQ01,Erreur de données
+51109046,DQ01,Erreur de données
+51109048,DQ01,Erreur de données
+51109049,ST02,Statistique
+51110002,DQ01,Erreur de données
+51110006,DQ01,Erreur de données
+51110013,DQ01,Erreur de données
+51111011,DQ01,Erreur de données
+51111029,DQ01,Erreur de données
+51111030,DQ01,Erreur de données
+51112001,DQ01,Erreur de données
+51112002,DQ01,Erreur de données
+51112005,DQ01,Erreur de données
+51112009,DQ01,Erreur de données
+51112010,DQ01,Erreur de données
+51112016,DQ01,Erreur de données
+51112019,DQ01,Erreur de données
+51112022,DQ01,Erreur de données
+51112023,DQ01,Erreur de données
+51112025,DQ01,Erreur de données
+51112027,DQ01,Erreur de données
+51113002,DQ01,Erreur de données
+51113003,DQ01,Erreur de données
+51113009,DQ01,Erreur de données
+51113012,DQ01,Erreur de données
+51113014,DQ01,Erreur de données
+51113018,DQ01,Erreur de données
+51113019,DQ01,Erreur de données
+51116002,DQ01,Erreur de données
+51116005,DQ01,Erreur de données
+51116017,DQ01,Erreur de données
+51116018,DQ01,Erreur de données
+51117009,DQ01,Erreur de données
+51117010,DQ01,Erreur de données
+51117011,DQ01,Erreur de données
+51117014,DQ01,Erreur de données
+51117017,DQ01,Erreur de données
+51119002,DQ01,Erreur de données
+51120006,ST02,Statistique
+51120009,DQ01,Erreur de données
+51120012,DQ01,Erreur de données
+51120017,DQ01,Erreur de données
+51120023,DQ01,Erreur de données
+51120034,DQ01,Erreur de données
+51120045,DQ01,Erreur de données
+51120047,DQ01,Erreur de données
+51120052,DQ01,Erreur de données
+51120067,DQ01,Erreur de données
+51121017,ST02,Statistique
+51121024,DQ01,Erreur de données
+51121037,DQ01,Erreur de données
+51121046,DQ01,Erreur de données
+51121048,DQ01,Erreur de données
+51122016,DQ01,Erreur de données
+51122020,ST02,Statistique
+51122027,ST02,Statistique
+51123008,DQ01,Erreur de données
+51123011,ST02,Statistique
+51123016,DQ01,Erreur de données
+51123020,DQ01,Erreur de données
+51123022,DQ01,Erreur de données
+51123026,ST02,Statistique
+51123028,ST02,Statistique
+51123033,DQ01,Erreur de données
+51123034,DQ01,Erreur de données
+51123035,DQ01,Erreur de données
+51123036,DQ01,Erreur de données
+51123037,DQ01,Erreur de données
+51123040,DQ01,Erreur de données
+51123041,DQ01,Erreur de données
+51123051,DQ01,Erreur de données
+51124005,DQ01,Erreur de données
+51124012,DQ01,Erreur de données
+51124016,DQ01,Erreur de données
+51124024,ST02,Statistique
+51124025,ST02,Statistique
+51124039,DQ01,Erreur de données
+51126002,DQ01,Erreur de données
+51126004,ST02,Statistique
+51126005,DQ01,Erreur de données
+51126006,ST02,Statistique
+51126013,DQ01,Erreur de données
+51126014,DQ01,Erreur de données
+51126016,DQ01,Erreur de données
+51126017,DQ01,Erreur de données
+51126020,DQ01,Erreur de données
+51126021,DQ01,Erreur de données
+51126022,DQ01,Erreur de données
+51126023,DQ01,Erreur de données
+51126026,DQ01,Erreur de données
+51126032,DQ01,Erreur de données
+51127009,DQ01,Erreur de données
+51127019,ST02,Statistique
+51127019,IF01,Statistique
+51127029,DQ01,Erreur de données
+51130023,ST02,Statistique
+51130038,ST02,Statistique
+51131001,DQ01,Erreur de données
+51131002,DQ01,Erreur de données
+51131003,ST02,Statistique
+51131005,DQ01,Erreur de données
+51131006,DQ01,Erreur de données
+51131008,DQ01,Erreur de données
+51131009,DQ01,Erreur de données
+51131010,ST02,Statistique
+51131012,DQ01,Erreur de données
+51131014,DQ01,Erreur de données
+51131017,DQ01,Erreur de données
+51131022,DQ01,Erreur de données
+51131023,DQ01,Erreur de données
+51131027,DQ01,Erreur de données
+51131028,DQ01,Erreur de données
+51131030,DQ01,Erreur de données
+51131034,DQ01,Erreur de données
+51131035,DQ01,Erreur de données
+51131037,DQ01,Erreur de données
+51131039,DQ01,Erreur de données
+51131043,DQ01,Erreur de données
+51131045,DQ01,Erreur de données
+51131046,DQ01,Erreur de données
+51131047,DQ01,Erreur de données
+51131052,ST02,Statistique
+51131054,DQ01,Erreur de données
+51131055,DQ01,Erreur de données
+51131057,DQ01,Erreur de données
+51131059,DQ01,Erreur de données
+51132006,DQ01,Erreur de données
+51132009,ST02,Statistique
+51132013,DQ01,Erreur de données
+51132019,DQ01,Erreur de données
+51134002,DQ01,Erreur de données
+51134004,DQ01,Erreur de données
+51134005,DQ01,Erreur de données
+51134007,DQ01,Erreur de données
+51134011,DQ01,Erreur de données
+51138002,DQ01,Erreur de données
+51138003,DQ01,Erreur de données
+51138012,DQ01,Erreur de données
+51138013,DQ01,Erreur de données
+51138016,DQ01,Erreur de données
+51138017,DQ01,Erreur de données
+51138019,DQ01,Erreur de données
+51140008,ST02,Statistique
+51140010,DQ01,Erreur de données
+51140012,DQ01,Erreur de données
+51140015,DQ01,Erreur de données
+51140017,DQ01,Erreur de données
+51140018,DQ01,Erreur de données
+51140019,DQ01,Erreur de données
+51140020,DQ01,Erreur de données
+51140024,DQ01,Erreur de données
+51140025,DQ01,Erreur de données
+51140027,DQ01,Erreur de données
+51140028,DQ01,Erreur de données
+51140030,DQ01,Erreur de données
+51140038,DQ01,Erreur de données
+51140039,DQ01,Erreur de données
+51140046,DQ01,Erreur de données
+51140049,DQ01,Erreur de données
+51143001,DQ01,Erreur de données
+51143002,DQ01,Erreur de données
+51143009,DQ01,Erreur de données
+51143010,DQ01,Erreur de données
+51143020,DQ01,Erreur de données
+51143024,DQ01,Erreur de données
+51143025,DQ01,Erreur de données
+51143031,DQ01,Erreur de données
+51143036,DQ01,Erreur de données
+51143044,DQ01,Erreur de données
+51143047,DQ01,Erreur de données
+51143048,DQ01,Erreur de données
+51143049,DQ01,Erreur de données
+51144006,DQ01,Erreur de données
+51144009,DQ01,Erreur de données
+51144013,DQ01,Erreur de données
+51145009,DQ01,Erreur de données
+51146001,DQ01,Erreur de données
+51146002,ST02,Statistique
+51146006,DQ01,Erreur de données
+51146008,DQ01,Erreur de données
+51146015,DQ01,Erreur de données
+51146023,DQ01,Erreur de données
+51147005,DQ01,Erreur de données
+51147011,DQ01,Erreur de données
+51147016,DQ01,Erreur de données
+51147019,DQ01,Erreur de données
+51147027,ST02,Statistique
+51147027,IF01,Statistique
+51147035,DQ01,Erreur de données
+51147036,DQ01,Erreur de données
+51147037,DQ01,Erreur de données
+51147038,DQ01,Erreur de données
+51147040,ST02,Statistique
+51147041,DQ01,Erreur de données
+51147043,DQ01,Erreur de données
+51147048,DQ01,Erreur de données
+51148004,DQ01,Erreur de données
+51148005,DQ01,Erreur de données
+51148008,DQ01,Erreur de données
+51148010,DQ01,Erreur de données
+51148013,DQ01,Erreur de données
+51148014,DQ01,Erreur de données
+51148015,DQ01,Erreur de données
+51148016,DQ01,Erreur de données
+51148018,DQ01,Erreur de données
+51148021,DQ01,Erreur de données
+51148023,DQ01,Erreur de données
+51148025,DQ01,Erreur de données
+51148033,DQ01,Erreur de données
+51148040,ST02,Statistique
+51150008,DQ01,Erreur de données
+51150011,DQ01,Erreur de données
+51150012,DQ01,Erreur de données
+51150013,DQ01,Erreur de données
+51150014,DQ01,Erreur de données
+51150017,DQ01,Erreur de données
+51150019,DQ01,Erreur de données
+51150020,DQ01,Erreur de données
+51150024,DQ01,Erreur de données
+51150028,DQ01,Erreur de données
+51150035,DQ01,Erreur de données
+51151006,DQ01,Erreur de données
+51151007,DQ01,Erreur de données
+51151010,DQ01,Erreur de données
+51151019,DQ01,Erreur de données
+51151020,DQ01,Erreur de données
+51151024,ST02,Statistique
+51151026,DQ01,Erreur de données
+51151034,DQ01,Erreur de données
+51151037,DQ01,Erreur de données
+51151038,DQ01,Erreur de données
+51151041,DQ01,Erreur de données
+51151043,ST02,Statistique
+51151046,DQ01,Erreur de données
+51152002,DQ01,Erreur de données
+51152004,DQ01,Erreur de données
+51152008,DQ01,Erreur de données
+51152011,DQ01,Erreur de données
+51153001,ST02,Statistique
+51153002,DQ01,Erreur de données
+51153013,DQ01,Erreur de données
+51153014,DQ01,Erreur de données
+51153021,ST02,Statistique
+51153031,DQ01,Erreur de données
+51154003,DQ01,Erreur de données
+51154009,DQ01,Erreur de données
+51154012,DQ01,Erreur de données
+51154016,DQ01,Erreur de données
+51154023,DQ01,Erreur de données
+51154024,DQ01,Erreur de données
+51154025,DQ01,Erreur de données
+51154026,DQ01,Erreur de données
+51154028,DQ01,Erreur de données
+51154033,DQ01,Erreur de données
+51154034,DQ01,Erreur de données
+51154045,DQ01,Erreur de données
+51156005,DQ01,Erreur de données
+51157005,DQ01,Erreur de données
+51157007,ST02,Statistique
+51157011,DQ01,Erreur de données
+51157013,DQ01,Erreur de données
+51157014,DQ01,Erreur de données
+51157016,DQ01,Erreur de données
+51157024,ST02,Statistique
+51157027,DQ01,Erreur de données
+51157029,DQ01,Erreur de données
+51157030,DQ01,Erreur de données
+51157046,DQ01,Erreur de données
+51157053,DQ01,Erreur de données
+51157055,DQ01,Erreur de données
+51160001,ST02,Statistique
+51160002,DQ01,Erreur de données
+51160003,ST02,Statistique
+51160004,ST02,Statistique
+51160012,DQ01,Erreur de données
+51160016,ST02,Statistique
+51160026,DQ01,Erreur de données
+51160029,DQ01,Erreur de données
+51160030,DQ01,Erreur de données
+51160031,DQ01,Erreur de données
+51160032,DQ01,Erreur de données
+51160035,ST02,Statistique
+51160036,DQ01,Erreur de données
+51160042,DQ01,Erreur de données
+51160049,DQ01,Erreur de données
+51160055,DQ01,Erreur de données
+51160059,DQ01,Erreur de données
+51160060,DQ01,Erreur de données
+51160062,DQ01,Erreur de données
+51160063,DQ01,Erreur de données
+51160066,DQ01,Erreur de données
+51161001,DQ01,Erreur de données
+51161002,DQ01,Erreur de données
+51161007,DQ01,Erreur de données
+51161009,DQ01,Erreur de données
+51161010,DQ01,Erreur de données
+51164002,DQ01,Erreur de données
+51164005,DQ01,Erreur de données
+51165001,DQ01,Erreur de données
+51165004,DQ01,Erreur de données
+51168002,DQ01,Erreur de données
+51168004,DQ01,Erreur de données
+51168005,DQ01,Erreur de données
+51168010,DQ01,Erreur de données
+51168011,DQ01,Erreur de données
+51168014,ST02,Statistique
+51168015,DQ01,Erreur de données
+51168016,DQ01,Erreur de données
+51168017,DQ01,Erreur de données
+51168018,ST02,Statistique
+51168022,DQ01,Erreur de données
+51168031,DQ01,Erreur de données
+51168033,DQ01,Erreur de données
+51168034,DQ01,Erreur de données
+51169004,DQ01,Erreur de données
+51169006,DQ01,Erreur de données
+51169010,DQ01,Erreur de données
+51169013,DQ01,Erreur de données
+51169019,DQ01,Erreur de données
+51169022,DQ01,Erreur de données
+51169024,DQ01,Erreur de données
+51169026,DQ01,Erreur de données
+51169027,DQ01,Erreur de données
+51169029,DQ01,Erreur de données
+51169031,DQ01,Erreur de données
+51169035,DQ01,Erreur de données
+51169039,DQ01,Erreur de données
+51169040,DQ01,Erreur de données
+51169041,DQ01,Erreur de données
+51169042,DQ01,Erreur de données
+51169043,DQ01,Erreur de données
+51169045,DQ01,Erreur de données
+51173001,DQ01,Erreur de données
+51173003,DQ01,Erreur de données
+51174001,DQ01,Erreur de données
+51691023,ST02,Statistique
+51693024,ST02,Statistique
+51699001,DQ01,Erreur de données
+51699002,DQ01,Erreur de données
+51699007,DQ01,Erreur de données
+51699009,DQ01,Erreur de données
+51699010,DQ01,Erreur de données
+51699016,DQ01,Erreur de données
+51699020,DQ01,Erreur de données
+51699021,DQ01,Erreur de données
+51699026,DQ01,Erreur de données
+51701002,DQ01,Erreur de données
+51703002,ST02,Statistique
+51703004,DQ01,Erreur de données
+51703006,ST02,Statistique
+51703006,IF01,Statistique
+51703007,DQ01,Erreur de données
+51703013,DQ01,Erreur de données
+51703018,DQ01,Erreur de données
+51703019,DQ01,Erreur de données
+51703027,DQ01,Erreur de données
+51703029,DQ01,Erreur de données
+51703038,DQ01,Erreur de données
+51704009,DQ01,Erreur de données
+51704012,DQ01,Erreur de données
+51704020,DQ01,Erreur de données
+51704024,DQ01,Erreur de données
+51704025,DQ01,Erreur de données
+51704032,DQ01,Erreur de données
+51704041,DQ01,Erreur de données
+51704048,DQ01,Erreur de données
+51704049,DQ01,Erreur de données
+51710001,DQ01,Erreur de données
+51710002,DQ01,Erreur de données
+51710004,DQ01,Erreur de données
+51710008,DQ01,Erreur de données
+51710011,DQ01,Erreur de données
+51711006,ST02,Statistique
+51711014,ST02,Statistique
+51711019,DQ01,Erreur de données
+51711024,ST02,Statistique
+51711037,ST02,Statistique
+51711041,ST02,Statistique
+51711048,DQ01,Erreur de données
+51711050,DQ01,Erreur de données
+51712001,DQ01,Erreur de données
+51712008,DQ01,Erreur de données
+51712009,DQ01,Erreur de données
+51712011,DQ01,Erreur de données
+51712018,DQ01,Erreur de données
+51712028,DQ01,Erreur de données
+51712031,DQ01,Erreur de données
+51712033,DQ01,Erreur de données
+51712035,DQ01,Erreur de données
+51712040,DQ01,Erreur de données
+51712041,DQ01,Erreur de données
+51712046,DQ01,Erreur de données
+51715005,DQ01,Erreur de données
+51716002,ST02,Statistique
+51716005,DQ01,Erreur de données
+51716007,DQ01,Erreur de données
+51716012,DQ01,Erreur de données
+51716013,DQ01,Erreur de données
+51716016,DQ01,Erreur de données
+51716017,DQ01,Erreur de données
+51716019,DQ01,Erreur de données
+51718007,DQ01,Erreur de données
+51719004,DQ01,Erreur de données
+51719006,DQ01,Erreur de données
+51720049,ST02,Statistique
+51721001,DQ01,Erreur de données
+51721003,DQ01,Erreur de données
+51721011,DQ01,Erreur de données
+51721013,DQ01,Erreur de données
+51721018,DQ01,Erreur de données
+51721021,ST02,Statistique
+51721023,ST02,Statistique
+51721025,DQ01,Erreur de données
+51721027,DQ01,Erreur de données
+51721028,DQ01,Erreur de données
+51721030,DQ01,Erreur de données
+51721031,DQ01,Erreur de données
+51721036,DQ01,Erreur de données
+51721049,ST02,Statistique
+51721051,DQ01,Erreur de données
+51721052,ST02,Statistique
+51721055,ST02,Statistique
+51721057,ST02,Statistique
+51721058,DQ01,Erreur de données
+51721062,DQ01,Erreur de données
+51721063,ST02,Statistique
+51724001,DQ01,Erreur de données
+51724002,DQ01,Erreur de données
+51724003,DQ01,Erreur de données
+51724012,DQ01,Erreur de données
+51724013,DQ01,Erreur de données
+51724015,DQ01,Erreur de données
+51726004,DQ01,Erreur de données
+51726005,DQ01,Erreur de données
+51726007,DQ01,Erreur de données
+51726011,ST02,Statistique
+51726021,DQ01,Erreur de données
+51726023,DQ01,Erreur de données
+51726024,DQ01,Erreur de données
+51726025,DQ01,Erreur de données
+51729004,ST02,Statistique
+51731005,DQ01,Erreur de données
+51733004,DQ01,Erreur de données
+51733007,DQ01,Erreur de données
+51733008,DQ01,Erreur de données
+51733013,DQ01,Erreur de données
+51733014,DQ01,Erreur de données
+51733017,DQ01,Erreur de données
+51733019,DQ01,Erreur de données
+51733020,DQ01,Erreur de données
+51733021,DQ01,Erreur de données
+51733024,DQ01,Erreur de données
+51733030,DQ01,Erreur de données
+51734007,ST02,Statistique
+51734009,ST02,Statistique
+51734018,DQ01,Erreur de données
+51734021,DQ01,Erreur de données
+51734026,DQ01,Erreur de données
+51734029,DQ01,Erreur de données
+51734037,DQ01,Erreur de données
+51734045,DQ01,Erreur de données
+51734050,DQ01,Erreur de données
+51734052,DQ01,Erreur de données
+51734054,DQ01,Erreur de données
+51735004,ST02,Statistique
+51735006,ST02,Statistique
+51735008,DQ01,Erreur de données
+51735014,DQ01,Erreur de données
+51735018,DQ01,Erreur de données
+51735019,DQ01,Erreur de données
+51735020,DQ01,Erreur de données
+51735021,DQ01,Erreur de données
+51735022,DQ01,Erreur de données
+51735023,ST02,Statistique
+51735025,DQ01,Erreur de données
+51735027,ST02,Statistique
+51735028,DQ01,Erreur de données
+51735030,DQ01,Erreur de données
+51735032,DQ01,Erreur de données
+51735033,DQ01,Erreur de données
+51739001,DQ01,Erreur de données
+51739011,DQ01,Erreur de données
+51739014,ST02,Statistique
+51739019,DQ01,Erreur de données
+51739023,DQ01,Erreur de données
+51739028,DQ01,Erreur de données
+51739030,DQ01,Erreur de données
+51739034,DQ01,Erreur de données
+51739037,ST02,Statistique
+51739040,ST02,Statistique
+51739043,ST02,Statistique
+51739044,ST02,Statistique
+51739050,DQ01,Erreur de données
+51739051,DQ01,Erreur de données
+51739054,ST02,Statistique
+51739054,IF01,Statistique
+51739055,ST02,Statistique
+51739059,DQ01,Erreur de données
+51739060,ST02,Statistique
+51739060,IF01,Statistique
+51741005,DQ01,Erreur de données
+51745022,DQ01,Erreur de données
+51745029,ST02,Statistique
+51748014,DQ01,Erreur de données
+51748016,DQ01,Erreur de données
+51748021,DQ01,Erreur de données
+51748028,DQ01,Erreur de données
+51748035,DQ01,Erreur de données
+51748040,DQ01,Erreur de données
+51748044,DQ01,Erreur de données
+51748046,DQ01,Erreur de données
+51748064,DQ01,Erreur de données
+51751005,ST02,Statistique
+51751010,ST02,Statistique
+51751013,DQ01,Erreur de données
+51751019,DQ01,Erreur de données
+51751021,ST02,Statistique
+51751031,DQ01,Erreur de données
+51751047,DQ01,Erreur de données
+51751049,DQ01,Erreur de données
+51751050,DQ01,Erreur de données
+51751063,DQ01,Erreur de données
+51751065,ST02,Statistique
+51752018,ST02,Statistique
+51752031,DQ01,Erreur de données
+51752037,ST02,Statistique
+51753017,DQ01,Erreur de données
+51760003,DQ01,Erreur de données
+51760008,DQ01,Erreur de données
+51760009,DQ01,Erreur de données
+51760012,DQ01,Erreur de données
+51760014,DQ01,Erreur de données
+51760020,DQ01,Erreur de données
+51760022,DQ01,Erreur de données
+51760024,ST02,Statistique
+51761001,DQ01,Erreur de données
+51761003,DQ01,Erreur de données
+51761004,DQ01,Erreur de données
+51761005,ST02,Statistique
+51761006,ST02,Statistique
+51761007,DQ01,Erreur de données
+51761009,ST02,Statistique
+51761013,DQ01,Erreur de données
+51761018,DQ01,Erreur de données
+51761019,DQ01,Erreur de données
+51761023,ST02,Statistique
+51761024,DQ01,Erreur de données
+51761025,DQ01,Erreur de données
+51761026,DQ01,Erreur de données
+51761027,DQ01,Erreur de données
+51761028,DQ01,Erreur de données
+51761029,DQ01,Erreur de données
+51761030,DQ01,Erreur de données
+51761038,ST02,Statistique
+51761040,DQ01,Erreur de données
+51761042,ST02,Statistique
+51761042,IF01,Statistique
+51761043,DQ01,Erreur de données
+51761044,DQ01,Erreur de données
+51761045,DQ01,Erreur de données
+51761048,DQ01,Erreur de données
+51761052,DQ01,Erreur de données
+51761053,DQ01,Erreur de données
+51761054,DQ01,Erreur de données
+51761058,ST02,Statistique
+51762025,DQ01,Erreur de données
+51763001,DQ01,Erreur de données
+51763028,DQ01,Erreur de données
+51763030,DQ01,Erreur de données
+51769003,DQ01,Erreur de données
+51770007,DQ01,Erreur de données
+51770008,ST02,Statistique
+51771024,ST02,Statistique
+51773037,DQ01,Erreur de données
+51774018,DQ01,Erreur de données
+51774019,DQ01,Erreur de données
+51774021,ST02,Statistique
+51774022,DQ01,Erreur de données
+51774037,ST02,Statistique
+51774038,DQ01,Erreur de données
+51774051,DQ01,Erreur de données
+51774054,DQ01,Erreur de données
+51774055,DQ01,Erreur de données
+51774058,DQ01,Erreur de données
+51774061,DQ01,Erreur de données
+51775014,DQ01,Erreur de données
+51775019,DQ01,Erreur de données
+51776010,DQ01,Erreur de données
+51776013,DQ01,Erreur de données
+51776014,DQ01,Erreur de données
+51776019,DQ01,Erreur de données
+51776022,DQ01,Erreur de données
+51776023,DQ01,Erreur de données
+51776030,DQ01,Erreur de données
+51778009,DQ01,Erreur de données
+51780003,DQ01,Erreur de données
+51783019,DQ01,Erreur de données
+51783025,DQ01,Erreur de données
+51783034,ST02,Statistique
+51783034,IF01,Statistique
+51783037,DQ01,Erreur de données
+51783041,DQ01,Erreur de données
+51783043,ST02,Statistique
+51785001,DQ01,Erreur de données
+51786001,DQ01,Erreur de données
+51786004,DQ01,Erreur de données
+51786009,DQ01,Erreur de données
+51786017,DQ01,Erreur de données
+51786019,DQ01,Erreur de données
+51789003,DQ01,Erreur de données
+51789004,DQ01,Erreur de données
+51789005,DQ01,Erreur de données
+51789009,DQ01,Erreur de données
+51789010,DQ01,Erreur de données
+51789011,DQ01,Erreur de données
+51789012,DQ01,Erreur de données
+51789015,DQ01,Erreur de données
+51789016,DQ01,Erreur de données
+51789017,DQ01,Erreur de données
+51789019,DQ01,Erreur de données
+51789023,ST02,Statistique
+51789024,DQ01,Erreur de données
+51789027,DQ01,Erreur de données
+51789029,DQ01,Erreur de données
+51789030,DQ01,Erreur de données
+51789031,DQ01,Erreur de données
+51789036,DQ01,Erreur de données
+51789046,DQ01,Erreur de données
+51790005,DQ01,Erreur de données
+51791018,DQ01,Erreur de données
+51798001,DQ01,Erreur de données
+51800009,DQ01,Erreur de données
+51805001,DQ01,Erreur de données
+51806001,DQ01,Erreur de données
+51806015,DQ01,Erreur de données
+51806016,DQ01,Erreur de données
+51806021,DQ01,Erreur de données
+51806023,DQ01,Erreur de données
+51808002,DQ01,Erreur de données
+51809014,DQ01,Erreur de données
+51809033,DQ01,Erreur de données
+51810003,DQ01,Erreur de données
+51810005,DQ01,Erreur de données
+51810007,DQ01,Erreur de données
+51810009,DQ01,Erreur de données
+51810011,DQ01,Erreur de données
+51810013,DQ01,Erreur de données
+51810016,DQ01,Erreur de données
+51810018,DQ01,Erreur de données
+51810032,DQ01,Erreur de données
+51810035,DQ01,Erreur de données
+51814002,DQ01,Erreur de données
+51814004,DQ01,Erreur de données
+51814006,DQ01,Erreur de données
+51814009,DQ01,Erreur de données
+51814011,DQ01,Erreur de données
+51814013,DQ01,Erreur de données
+51814014,DQ01,Erreur de données
+51814017,DQ01,Erreur de données
+51815006,DQ01,Erreur de données
+51815009,DQ01,Erreur de données
+51815012,DQ01,Erreur de données
+51815014,DQ01,Erreur de données
+51815015,DQ01,Erreur de données
+51815016,DQ01,Erreur de données
+51815017,DQ01,Erreur de données
+51822004,DQ01,Erreur de données
+51822021,DQ01,Erreur de données
+51822023,DQ01,Erreur de données
+51822036,DQ01,Erreur de données
+51822049,DQ01,Erreur de données
+51822051,ST02,Statistique
+51822051,IF01,Statistique
+51822054,DQ01,Erreur de données
+51822062,DQ01,Erreur de données
+51823001,DQ01,Erreur de données
+51823002,DQ01,Erreur de données
+51823005,DQ01,Erreur de données
+51823007,DQ01,Erreur de données
+51823009,DQ01,Erreur de données
+51823010,DQ01,Erreur de données
+51823016,DQ01,Erreur de données
+51823018,DQ01,Erreur de données
+51823023,DQ01,Erreur de données
+51823028,DQ01,Erreur de données
+51823029,DQ01,Erreur de données
+51823033,DQ01,Erreur de données
+51823035,DQ01,Erreur de données
+51823037,DQ01,Erreur de données
+51824009,DQ01,Erreur de données
+51824039,DQ01,Erreur de données
+51825035,ST02,Statistique
+51825040,ST02,Statistique
+51826004,DQ01,Erreur de données
+51826006,DQ01,Erreur de données
+51826007,DQ01,Erreur de données
+51826008,DQ01,Erreur de données
+51826009,DQ01,Erreur de données
+51826010,DQ01,Erreur de données
+51826021,DQ01,Erreur de données
+51826024,ST02,Statistique
+51826026,DQ01,Erreur de données
+51827001,DQ01,Erreur de données
+51827003,DQ01,Erreur de données
+51827005,DQ01,Erreur de données
+51827007,DQ01,Erreur de données
+51827013,DQ01,Erreur de données
+51827021,DQ01,Erreur de données
+51827023,DQ01,Erreur de données
+51827025,DQ01,Erreur de données
+51827026,DQ01,Erreur de données
+51827027,DQ01,Erreur de données
+51827030,DQ01,Erreur de données
+51828020,DQ01,Erreur de données
+51828035,DQ01,Erreur de données
+51828036,DQ01,Erreur de données
+51828039,DQ01,Erreur de données
+51829002,DQ01,Erreur de données
+51829004,DQ01,Erreur de données
+51829006,DQ01,Erreur de données
+51830001,DQ01,Erreur de données
+51830003,DQ01,Erreur de données
+51830004,ST02,Statistique
+51830005,DQ01,Erreur de données
+51830007,ST02,Statistique
+51830012,ST02,Statistique
+51830015,ST02,Statistique
+51830022,ST02,Statistique
+51830032,DQ01,Erreur de données
+51830035,ST02,Statistique
+51832002,DQ01,Erreur de données
+51832004,DQ01,Erreur de données
+51832014,DQ01,Erreur de données
+51832043,DQ01,Erreur de données
+51833006,DQ01,Erreur de données
+51833014,DQ01,Erreur de données
+51835002,DQ01,Erreur de données
+51835005,DQ01,Erreur de données
+51835006,DQ01,Erreur de données
+51835011,DQ01,Erreur de données
+51835013,DQ01,Erreur de données
+51837003,DQ01,Erreur de données
+51837004,DQ01,Erreur de données
+51837005,DQ01,Erreur de données
+51837009,DQ01,Erreur de données
+51837012,DQ01,Erreur de données
+51837014,DQ01,Erreur de données
+51837019,DQ01,Erreur de données
+51837020,DQ01,Erreur de données
+51837021,DQ01,Erreur de données
+51837022,DQ01,Erreur de données
+51837024,DQ01,Erreur de données
+51837029,ST02,Statistique
+51837030,DQ01,Erreur de données
+51837031,DQ01,Erreur de données
+51837032,DQ01,Erreur de données
+51837035,DQ01,Erreur de données
+51837040,DQ01,Erreur de données
+51837045,DQ01,Erreur de données
+51839009,DQ01,Erreur de données
+51839015,DQ01,Erreur de données
+51839020,DQ01,Erreur de données
+51839023,DQ01,Erreur de données
+51839025,ST02,Statistique
+51839035,DQ01,Erreur de données
+51839037,DQ01,Erreur de données
+51839045,DQ01,Erreur de données
+51839049,DQ01,Erreur de données
+51840001,DQ01,Erreur de données
+51842002,DQ01,Erreur de données
+51844001,DQ01,Erreur de données
+51845012,DQ01,Erreur de données
+51845051,DQ01,Erreur de données
+51850008,DQ01,Erreur de données
+51850010,DQ01,Erreur de données
+51850011,DQ01,Erreur de données
+51850015,DQ01,Erreur de données
+51850018,ST02,Statistique
+51850019,DQ01,Erreur de données
+51850020,DQ01,Erreur de données
+51850021,ST02,Statistique
+51850022,DQ01,Erreur de données
+51850023,DQ01,Erreur de données
+51850025,DQ01,Erreur de données
+51850029,ST02,Statistique
+51850033,DQ01,Erreur de données
+51850034,DQ01,Erreur de données
+51850037,DQ01,Erreur de données
+51850040,DQ01,Erreur de données
+51850041,DQ01,Erreur de données
+51851001,DQ01,Erreur de données
+51851005,DQ01,Erreur de données
+51853001,DQ01,Erreur de données
+51853012,DQ01,Erreur de données
+51855004,DQ01,Erreur de données
+51855022,DQ01,Erreur de données
+51855031,ST02,Statistique
+51855042,ST02,Statistique
+51856020,ST01,Statistique
+51856026,ST02,Statistique
+51857001,DQ01,Erreur de données
+51857002,ST02,Statistique
+51857003,DQ01,Erreur de données
+51857005,ST02,Statistique
+51857006,DQ01,Erreur de données
+51857008,DQ01,Erreur de données
+51857009,DQ01,Erreur de données
+51857013,DQ01,Erreur de données
+51857017,DQ01,Erreur de données
+51857018,ST02,Statistique
+51857019,DQ01,Erreur de données
+51857021,ST02,Statistique
+51857022,ST02,Statistique
+51857030,DQ01,Erreur de données
+51857031,DQ01,Erreur de données
+51857034,DQ01,Erreur de données
+51857038,DQ01,Erreur de données
+51857039,DQ01,Erreur de données
+51857041,DQ01,Erreur de données
+51857042,DQ01,Erreur de données
+51857044,DQ01,Erreur de données
+51857045,DQ01,Erreur de données
+51858004,DQ01,Erreur de données
+51858006,DQ01,Erreur de données
+51858008,DQ01,Erreur de données
+51858009,DQ01,Erreur de données
+51858010,DQ01,Erreur de données
+51858011,DQ01,Erreur de données
+51858012,ST02,Statistique
+51858014,DQ01,Erreur de données
+51858016,ST02,Statistique
+51858017,DQ01,Erreur de données
+51858019,DQ01,Erreur de données
+51858026,DQ01,Erreur de données
+51858029,DQ01,Erreur de données
+51858030,ST02,Statistique
+51858032,DQ01,Erreur de données
+51858033,DQ01,Erreur de données
+51858034,DQ01,Erreur de données
+51858038,DQ01,Erreur de données
+51858039,DQ01,Erreur de données
+51858041,ST02,Statistique
+51859003,DQ01,Erreur de données
+51860031,ST02,Statistique
+51861003,DQ01,Erreur de données
+51861007,DQ01,Erreur de données
+51861016,DQ01,Erreur de données
+51861018,DQ01,Erreur de données
+51861023,DQ01,Erreur de données
+51864001,DQ01,Erreur de données
+51864012,DQ01,Erreur de données
+51867004,DQ01,Erreur de données
+51874003,DQ01,Erreur de données
+51874005,DQ01,Erreur de données
+51874006,DQ01,Erreur de données
+51874012,DQ01,Erreur de données
+51875003,DQ01,Erreur de données
+51875005,DQ01,Erreur de données
+51875007,DQ01,Erreur de données
+51875011,DQ01,Erreur de données
+51875012,DQ01,Erreur de données
+51875015,DQ01,Erreur de données
+51875016,DQ01,Erreur de données
+51875017,DQ01,Erreur de données
+51875022,DQ01,Erreur de données
+51875026,DQ01,Erreur de données
+53451001,DQ01,Erreur de données
+53452003,DQ01,Erreur de données
+53452011,DQ01,Erreur de données
+53452012,DQ01,Erreur de données
+53452013,DQ01,Erreur de données
+53452015,DQ01,Erreur de données
+53452018,ST02,Statistique
+53452023,ST02,Statistique
+53452029,DQ01,Erreur de données
+53452035,DQ01,Erreur de données
+53452036,DQ01,Erreur de données
+53452038,DQ01,Erreur de données
+53452039,DQ01,Erreur de données
+53452042,DQ01,Erreur de données
+53452043,DQ01,Erreur de données
+53454020,DQ01,Erreur de données
+53454037,DQ01,Erreur de données
+53455017,DQ01,Erreur de données
+53456004,DQ01,Erreur de données
+53457006,ST02,Statistique
+53457021,ST02,Statistique
+53457033,ST02,Statistique
+53457037,DQ01,Erreur de données
+53458002,DQ01,Erreur de données
+53458004,DQ01,Erreur de données
+53458006,DQ01,Erreur de données
+53458007,DQ01,Erreur de données
+53458008,DQ01,Erreur de données
+53458009,DQ01,Erreur de données
+53458011,DQ01,Erreur de données
+53458015,DQ01,Erreur de données
+53458016,DQ01,Erreur de données
+53458020,DQ01,Erreur de données
+53458021,DQ01,Erreur de données
+53458022,DQ01,Erreur de données
+53458025,DQ01,Erreur de données
+53458026,DQ01,Erreur de données
+53458029,ST02,Statistique
+53458031,DQ01,Erreur de données
+53458032,DQ01,Erreur de données
+53458033,DQ01,Erreur de données
+53458037,DQ01,Erreur de données
+53458039,DQ01,Erreur de données
+53458043,DQ01,Erreur de données
+53458047,DQ01,Erreur de données
+53458049,DQ01,Erreur de données
+53458050,DQ01,Erreur de données
+53459001,DQ01,Erreur de données
+53459003,DQ01,Erreur de données
+53459008,DQ01,Erreur de données
+53459012,DQ01,Erreur de données
+53459022,DQ01,Erreur de données
+53459027,DQ01,Erreur de données
+53459043,DQ01,Erreur de données
+53459049,DQ01,Erreur de données
+53460011,DQ01,Erreur de données
+53460013,DQ01,Erreur de données
+53460017,ST02,Statistique
+53460023,ST02,Statistique
+53460027,DQ01,Erreur de données
+53460030,DQ01,Erreur de données
+53460035,DQ01,Erreur de données
+53460036,DQ01,Erreur de données
+53460037,DQ01,Erreur de données
+53460039,DQ01,Erreur de données
+53460050,ST02,Statistique
+53460050,IF01,Statistique
+53460053,DQ01,Erreur de données
+53463003,DQ01,Erreur de données
+53464025,DQ01,Erreur de données
+53464026,DQ01,Erreur de données
+53465002,DQ01,Erreur de données
+53465007,DQ01,Erreur de données
+53465010,ST02,Statistique
+53465012,DQ01,Erreur de données
+53465014,DQ01,Erreur de données
+53465015,DQ01,Erreur de données
+53465022,DQ01,Erreur de données
+53465023,DQ01,Erreur de données
+53465027,DQ01,Erreur de données
+53465033,ST02,Statistique
+53465035,ST02,Statistique
+53465039,ST02,Statistique
+53465041,ST02,Statistique
+53465045,DQ01,Erreur de données
+53465047,DQ01,Erreur de données
+53465048,DQ01,Erreur de données
+53465051,DQ01,Erreur de données
+53465053,ST02,Statistique
+53465054,ST02,Statistique
+53465060,DQ01,Erreur de données
+53465066,ST02,Statistique
+53468006,DQ01,Erreur de données
+53468014,DQ01,Erreur de données
+53468016,DQ01,Erreur de données
+53468022,DQ01,Erreur de données
+53468023,DQ01,Erreur de données
+53468036,DQ01,Erreur de données
+53468040,DQ01,Erreur de données
+53468041,DQ01,Erreur de données
+53468051,DQ01,Erreur de données
+53468052,DQ01,Erreur de données
+53469008,DQ01,Erreur de données
+53470002,DQ01,Erreur de données
+53470005,DQ01,Erreur de données
+53470006,DQ01,Erreur de données
+53470009,DQ01,Erreur de données
+53470011,DQ01,Erreur de données
+53470013,DQ01,Erreur de données
+53470014,DQ01,Erreur de données
+53470021,ST02,Statistique
+53470022,DQ01,Erreur de données
+53470025,DQ01,Erreur de données
+53470026,DQ01,Erreur de données
+53472011,DQ01,Erreur de données
+53472016,DQ01,Erreur de données
+53472018,ST01,Statistique
+53472023,DQ01,Erreur de données
+53472031,DQ01,Erreur de données
+53472034,ST02,Statistique
+53472037,DQ01,Erreur de données
+53472038,DQ01,Erreur de données
+53472041,DQ01,Erreur de données
+53472046,DQ01,Erreur de données
+53472047,DQ01,Erreur de données
+53472048,DQ01,Erreur de données
+53472051,DQ01,Erreur de données
+53473001,DQ01,Erreur de données
+53474004,DQ01,Erreur de données
+53474005,DQ01,Erreur de données
+53474007,DQ01,Erreur de données
+53474009,DQ01,Erreur de données
+53474013,DQ01,Erreur de données
+53474015,DQ01,Erreur de données
+53474017,DQ01,Erreur de données
+53474026,DQ01,Erreur de données
+53474027,DQ01,Erreur de données
+53474030,DQ01,Erreur de données
+53475002,DQ01,Erreur de données
+53475006,ST02,Statistique
+53475031,DQ01,Erreur de données
+53475038,DQ01,Erreur de données
+53475044,DQ01,Erreur de données
+53476005,DQ01,Erreur de données
+53476007,DQ01,Erreur de données
+53476008,DQ01,Erreur de données
+53476009,DQ01,Erreur de données
+53476013,DQ01,Erreur de données
+53476015,DQ01,Erreur de données
+53477001,DQ01,Erreur de données
+53477003,DQ01,Erreur de données
+53477006,DQ01,Erreur de données
+53477016,DQ01,Erreur de données
+53477019,DQ01,Erreur de données
+53477020,DQ01,Erreur de données
+53477021,DQ01,Erreur de données
+53477022,DQ01,Erreur de données
+53477026,DQ01,Erreur de données
+53477030,DQ01,Erreur de données
+53478006,ST02,Statistique
+53478016,DQ01,Erreur de données
+53480015,DQ01,Erreur de données
+53480028,DQ01,Erreur de données
+53480031,DQ01,Erreur de données
+53483006,ST02,Statistique
+53483007,DQ01,Erreur de données
+53483008,DQ01,Erreur de données
+53483010,DQ01,Erreur de données
+53483013,DQ01,Erreur de données
+53483015,DQ01,Erreur de données
+53483017,DQ01,Erreur de données
+53483023,ST02,Statistique
+53483023,IF01,Statistique
+53483025,DQ01,Erreur de données
+53483027,DQ01,Erreur de données
+53483030,DQ01,Erreur de données
+53483031,DQ01,Erreur de données
+53483033,DQ01,Erreur de données
+53483037,DQ01,Erreur de données
+53483038,DQ01,Erreur de données
+53483039,DQ01,Erreur de données
+53483040,DQ01,Erreur de données
+53483041,DQ01,Erreur de données
+53483042,ST02,Statistique
+53483044,DQ01,Erreur de données
+53484001,DQ01,Erreur de données
+53485002,DQ01,Erreur de données
+53485004,DQ01,Erreur de données
+53485005,DQ01,Erreur de données
+53485006,DQ01,Erreur de données
+53485008,DQ01,Erreur de données
+53485010,DQ01,Erreur de données
+53485011,DQ01,Erreur de données
+53485016,DQ01,Erreur de données
+53485017,DQ01,Erreur de données
+53485019,DQ01,Erreur de données
+53485020,DQ01,Erreur de données
+53485022,DQ01,Erreur de données
+53485024,DQ01,Erreur de données
+53485030,DQ01,Erreur de données
+53485032,DQ01,Erreur de données
+53485034,DQ01,Erreur de données
+53485038,DQ01,Erreur de données
+53485041,DQ01,Erreur de données
+53485045,ST02,Statistique
+53485047,DQ01,Erreur de données
+53485048,DQ01,Erreur de données
+53485051,DQ01,Erreur de données
+53485053,DQ01,Erreur de données
+53485057,ST02,Statistique
+53489001,DQ01,Erreur de données
+53492001,DQ01,Erreur de données
+53492007,DQ01,Erreur de données
+53492014,DQ01,Erreur de données
+53492019,DQ01,Erreur de données
+53492027,DQ01,Erreur de données
+53492030,DQ01,Erreur de données
+53493008,ST02,Statistique
+53493013,ST02,Statistique
+53496002,DQ01,Erreur de données
+53496003,DQ01,Erreur de données
+53496004,DQ01,Erreur de données
+53496008,DQ01,Erreur de données
+53497007,DQ01,Erreur de données
+53497009,DQ01,Erreur de données
+53497019,ST02,Statistique
+53497019,IF01,Statistique
+53497033,DQ01,Erreur de données
+53500004,DQ01,Erreur de données
+53500009,DQ01,Erreur de données
+53500012,DQ01,Erreur de données
+53500013,DQ01,Erreur de données
+53500018,DQ01,Erreur de données
+53500020,DQ01,Erreur de données
+53500024,DQ01,Erreur de données
+53500026,DQ01,Erreur de données
+53500028,ST01,Statistique
+53502001,DQ01,Erreur de données
+53502003,DQ01,Erreur de données
+53502004,DQ01,Erreur de données
+53502005,DQ01,Erreur de données
+53502006,DQ01,Erreur de données
+53502007,DQ01,Erreur de données
+53502008,DQ01,Erreur de données
+53502010,DQ01,Erreur de données
+53502012,DQ01,Erreur de données
+53502034,DQ01,Erreur de données
+53502038,DQ01,Erreur de données
+53503004,DQ01,Erreur de données
+53505010,DQ01,Erreur de données
+53505040,DQ01,Erreur de données
+53506020,ST02,Statistique
+53506020,IF01,Statistique
+53506028,ST02,Statistique
+53506033,DQ01,Erreur de données
+53507003,DQ01,Erreur de données
+53508002,ST02,Statistique
+53508005,DQ01,Erreur de données
+53508017,DQ01,Erreur de données
+53508018,DQ01,Erreur de données
+53508019,DQ01,Erreur de données
+53508020,DQ01,Erreur de données
+53508022,DQ01,Erreur de données
+53509005,ST02,Statistique
+53510005,DQ01,Erreur de données
+53512016,DQ01,Erreur de données
+53513002,DQ01,Erreur de données
+53513007,DQ01,Erreur de données
+53513008,DQ01,Erreur de données
+53513012,DQ01,Erreur de données
+53513014,DQ01,Erreur de données
+53513016,DQ01,Erreur de données
+53513017,DQ01,Erreur de données
+53513019,DQ01,Erreur de données
+53513026,DQ01,Erreur de données
+53513029,DQ01,Erreur de données
+53513030,DQ01,Erreur de données
+53513033,DQ01,Erreur de données
+53513034,DQ01,Erreur de données
+53513035,DQ01,Erreur de données
+53513037,DQ01,Erreur de données
+53513041,DQ01,Erreur de données
+53513042,DQ01,Erreur de données
+53513045,DQ01,Erreur de données
+53513047,DQ01,Erreur de données
+53514008,DQ01,Erreur de données
+53514009,DQ01,Erreur de données
+53514011,ST02,Statistique
+53514028,DQ01,Erreur de données
+53514029,DQ01,Erreur de données
+53514030,DQ01,Erreur de données
+53514037,DQ01,Erreur de données
+53514041,DQ01,Erreur de données
+53514042,DQ01,Erreur de données
+53514045,DQ01,Erreur de données
+53514046,DQ01,Erreur de données
+53514051,DQ01,Erreur de données
+53514053,DQ01,Erreur de données
+53514056,DQ01,Erreur de données
+53514058,DQ01,Erreur de données
+53516001,DQ01,Erreur de données
+53518003,DQ01,Erreur de données
+53518006,DQ01,Erreur de données
+53518008,DQ01,Erreur de données
+53518012,ST02,Statistique
+53518018,DQ01,Erreur de données
+53518020,ST02,Statistique
+53518021,ST02,Statistique
+53518023,DQ01,Erreur de données
+53518024,ST02,Statistique
+53518031,DQ01,Erreur de données
+53518032,DQ01,Erreur de données
+53518034,DQ01,Erreur de données
+53518035,DQ01,Erreur de données
+53518036,DQ01,Erreur de données
+53518040,DQ01,Erreur de données
+53518041,ST02,Statistique
+53519001,DQ01,Erreur de données
+53520002,DQ01,Erreur de données
+53520005,DQ01,Erreur de données
+53520007,DQ01,Erreur de données
+53520009,DQ01,Erreur de données
+53520011,DQ01,Erreur de données
+53520017,DQ01,Erreur de données
+53520023,DQ01,Erreur de données
+53520026,DQ01,Erreur de données
+53520033,DQ01,Erreur de données
+53520034,DQ01,Erreur de données
+53520035,DQ01,Erreur de données
+53520037,DQ01,Erreur de données
+53520038,DQ01,Erreur de données
+53522001,DQ01,Erreur de données
+53522002,DQ01,Erreur de données
+53524002,DQ01,Erreur de données
+53524003,DQ01,Erreur de données
+53524005,DQ01,Erreur de données
+53524006,DQ01,Erreur de données
+53524009,DQ01,Erreur de données
+53524012,DQ01,Erreur de données
+53524013,DQ01,Erreur de données
+53524014,DQ01,Erreur de données
+53524015,DQ01,Erreur de données
+53524019,DQ01,Erreur de données
+53524021,DQ01,Erreur de données
+53524025,DQ01,Erreur de données
+53524027,DQ01,Erreur de données
+53524035,DQ01,Erreur de données
+53524036,DQ01,Erreur de données
+53524040,DQ01,Erreur de données
+53524045,DQ01,Erreur de données
+53524047,DQ01,Erreur de données
+53524048,DQ01,Erreur de données
+53524050,DQ01,Erreur de données
+53525001,DQ01,Erreur de données
+53525003,DQ01,Erreur de données
+53525004,DQ01,Erreur de données
+53525006,DQ01,Erreur de données
+53525009,DQ01,Erreur de données
+53526015,DQ01,Erreur de données
+53527003,DQ01,Erreur de données
+53527047,DQ01,Erreur de données
+53527057,DQ01,Erreur de données
+53528007,DQ01,Erreur de données
+53530002,DQ01,Erreur de données
+53530004,DQ01,Erreur de données
+53530006,DQ01,Erreur de données
+53530009,DQ01,Erreur de données
+53530012,DQ01,Erreur de données
+53530013,ST02,Statistique
+53530016,DQ01,Erreur de données
+53530018,DQ01,Erreur de données
+53530019,DQ01,Erreur de données
+53530020,DQ01,Erreur de données
+53530025,DQ01,Erreur de données
+53530026,DQ01,Erreur de données
+53530030,DQ01,Erreur de données
+53530031,DQ01,Erreur de données
+53530039,DQ01,Erreur de données
+53531002,ST02,Statistique
+53531027,ST02,Statistique
+53531034,ST02,Statistique
+53533003,DQ01,Erreur de données
+53533007,DQ01,Erreur de données
+53533011,DQ01,Erreur de données
+53533013,DQ01,Erreur de données
+53533014,DQ01,Erreur de données
+53533015,DQ01,Erreur de données
+53533022,DQ01,Erreur de données
+53533024,DQ01,Erreur de données
+53533025,DQ01,Erreur de données
+53534003,DQ01,Erreur de données
+53534027,DQ01,Erreur de données
+53535001,DQ01,Erreur de données
+53535005,DQ01,Erreur de données
+53535006,ST02,Statistique
+53535009,ST02,Statistique
+53535015,DQ01,Erreur de données
+53535016,DQ01,Erreur de données
+53535017,DQ01,Erreur de données
+53535018,DQ01,Erreur de données
+53535019,DQ01,Erreur de données
+53535020,ST02,Statistique
+53535021,DQ01,Erreur de données
+53535022,DQ01,Erreur de données
+53535026,ST02,Statistique
+53535029,DQ01,Erreur de données
+53535030,DQ01,Erreur de données
+53535034,DQ01,Erreur de données
+53535035,DQ01,Erreur de données
+53535036,DQ01,Erreur de données
+53536006,DQ01,Erreur de données
+53536019,DQ01,Erreur de données
+53536029,ST02,Statistique
+53536031,DQ01,Erreur de données
+53536038,DQ01,Erreur de données
+53536043,ST02,Statistique
+53536046,DQ01,Erreur de données
+53536047,DQ01,Erreur de données
+53536051,DQ01,Erreur de données
+53537001,DQ01,Erreur de données
+53537003,DQ01,Erreur de données
+53539004,DQ01,Erreur de données
+53539007,DQ01,Erreur de données
+53539008,DQ01,Erreur de données
+53539010,DQ01,Erreur de données
+53539012,DQ01,Erreur de données
+53539015,DQ01,Erreur de données
+53539017,DQ01,Erreur de données
+53540002,DQ01,Erreur de données
+53540007,DQ01,Erreur de données
+53540008,DQ01,Erreur de données
+53540011,DQ01,Erreur de données
+53540013,DQ01,Erreur de données
+53541003,DQ01,Erreur de données
+53541004,DQ01,Erreur de données
+53541006,DQ01,Erreur de données
+53541008,DQ01,Erreur de données
+53541012,DQ01,Erreur de données
+53541019,DQ01,Erreur de données
+53541022,DQ01,Erreur de données
+53541024,DQ01,Erreur de données
+53541028,DQ01,Erreur de données
+53541039,DQ01,Erreur de données
+53541040,DQ01,Erreur de données
+53542001,DQ01,Erreur de données
+53542003,ST02,Statistique
+53551002,DQ01,Erreur de données
+53551008,DQ01,Erreur de données
+53551010,DQ01,Erreur de données
+53551011,DQ01,Erreur de données
+53551015,DQ01,Erreur de données
+53551017,DQ01,Erreur de données
+53551018,DQ01,Erreur de données
+53551026,DQ01,Erreur de données
+53551031,DQ01,Erreur de données
+53551033,DQ01,Erreur de données
+53551034,DQ01,Erreur de données
+53552002,DQ01,Erreur de données
+53552018,ST02,Statistique
+53555002,DQ01,Erreur de données
+53556002,DQ01,Erreur de données
+53559001,DQ01,Erreur de données
+53560005,DQ01,Erreur de données
+53560012,DQ01,Erreur de données
+53560013,ST02,Statistique
+53560014,DQ01,Erreur de données
+53560019,DQ01,Erreur de données
+53560022,DQ01,Erreur de données
+53560027,DQ01,Erreur de données
+53560034,DQ01,Erreur de données
+53560038,DQ01,Erreur de données
+53560040,DQ01,Erreur de données
+53560043,DQ01,Erreur de données
+53560048,DQ01,Erreur de données
+53560059,DQ01,Erreur de données
+53560060,DQ01,Erreur de données
+53561015,ST02,Statistique
+53561041,ST02,Statistique
+53562023,ST02,Statistique
+53562029,DQ01,Erreur de données
+53562046,DQ01,Erreur de données
+53563027,DQ01,Erreur de données
+53565001,DQ01,Erreur de données
+53565003,DQ01,Erreur de données
+53565004,DQ01,Erreur de données
+53565008,DQ01,Erreur de données
+53565010,DQ01,Erreur de données
+53565012,DQ01,Erreur de données
+53565015,DQ01,Erreur de données
+53565020,DQ01,Erreur de données
+53565025,DQ01,Erreur de données
+53565031,DQ01,Erreur de données
+53565034,DQ01,Erreur de données
+53565040,DQ01,Erreur de données
+53565046,DQ01,Erreur de données
+53566004,ST02,Statistique
+53566027,ST02,Statistique
+53566036,ST02,Statistique
+53567001,DQ01,Erreur de données
+53567002,DQ01,Erreur de données
+53567003,DQ01,Erreur de données
+53567004,DQ01,Erreur de données
+53567012,DQ01,Erreur de données
+53567015,DQ01,Erreur de données
+53567017,DQ01,Erreur de données
+53567026,DQ01,Erreur de données
+53567031,DQ01,Erreur de données
+53567040,DQ01,Erreur de données
+53567041,DQ01,Erreur de données
+53567043,DQ01,Erreur de données
+53568009,DQ01,Erreur de données
+53569002,DQ01,Erreur de données
+53569005,DQ01,Erreur de données
+53569006,DQ01,Erreur de données
+53569013,DQ01,Erreur de données
+53569018,DQ01,Erreur de données
+53569023,DQ01,Erreur de données
+53569024,DQ01,Erreur de données
+53569026,DQ01,Erreur de données
+53569031,DQ01,Erreur de données
+53569034,DQ01,Erreur de données
+53570001,DQ01,Erreur de données
+53570002,ST02,Statistique
+53570012,DQ01,Erreur de données
+53570026,DQ01,Erreur de données
+53570030,DQ01,Erreur de données
+53570037,DQ01,Erreur de données
+53570038,DQ01,Erreur de données
+53570042,DQ01,Erreur de données
+53570048,DQ01,Erreur de données
+53570050,DQ01,Erreur de données
+53571005,ST02,Statistique
+53571009,ST02,Statistique
+53571011,DQ01,Erreur de données
+53571014,DQ01,Erreur de données
+53571017,DQ01,Erreur de données
+53571019,DQ01,Erreur de données
+53572003,DQ01,Erreur de données
+53573008,DQ01,Erreur de données
+53573012,DQ01,Erreur de données
+53573013,ST02,Statistique
+53573014,DQ01,Erreur de données
+53573039,DQ01,Erreur de données
+53573041,DQ01,Erreur de données
+53573048,DQ01,Erreur de données
+53576032,DQ01,Erreur de données
+53577003,DQ01,Erreur de données
+53577004,DQ01,Erreur de données
+53577005,DQ01,Erreur de données
+53577007,DQ01,Erreur de données
+53577009,DQ01,Erreur de données
+53577016,DQ01,Erreur de données
+53577021,DQ01,Erreur de données
+53577023,DQ01,Erreur de données
+53577027,ST02,Statistique
+53577029,DQ01,Erreur de données
+53577032,DQ01,Erreur de données
+53577033,ST02,Statistique
+53577036,DQ01,Erreur de données
+53577037,DQ01,Erreur de données
+53577038,DQ01,Erreur de données
+53578003,ST02,Statistique
+53578009,DQ01,Erreur de données
+53580019,DQ01,Erreur de données
+53580032,DQ01,Erreur de données
+53581001,DQ01,Erreur de données
+53581004,DQ01,Erreur de données
+53581005,DQ01,Erreur de données
+53581006,DQ01,Erreur de données
+53582007,DQ01,Erreur de données
+53582010,DQ01,Erreur de données
+53582011,DQ01,Erreur de données
+53582013,DQ01,Erreur de données
+53583008,ST02,Statistique
+53586001,ST02,Statistique
+53587005,ST02,Statistique
+53587005,IF01,Statistique
+53590001,DQ01,Erreur de données
+53590005,DQ01,Erreur de données
+53590006,DQ01,Erreur de données
+53590008,ST02,Statistique
+53590013,DQ01,Erreur de données
+53590014,DQ01,Erreur de données
+53590017,DQ01,Erreur de données
+53590024,ST02,Statistique
+53590027,ST02,Statistique
+53590029,DQ01,Erreur de données
+53592001,DQ01,Erreur de données
+53595002,ST02,Statistique
+53595002,IF01,Statistique
+53598001,DQ01,Erreur de données
+53598004,ST02,Statistique
+53600008,DQ01,Erreur de données
+53605004,DQ01,Erreur de données
+53605005,DQ01,Erreur de données
+53605007,ST02,Statistique
+53605008,DQ01,Erreur de données
+53605009,DQ01,Erreur de données
+53605011,DQ01,Erreur de données
+53605012,DQ01,Erreur de données
+53605017,DQ01,Erreur de données
+53605020,DQ01,Erreur de données
+53605021,DQ01,Erreur de données
+53605023,ST02,Statistique
+53606003,DQ01,Erreur de données
+53606027,DQ01,Erreur de données
+53606039,DQ01,Erreur de données
+53607004,DQ01,Erreur de données
+53608006,DQ01,Erreur de données
+53613022,DQ01,Erreur de données
+53613033,DQ01,Erreur de données
+53613041,DQ01,Erreur de données
+53613048,DQ01,Erreur de données
+53614029,ST02,Statistique
+53614029,IF01,Statistique
+53614046,DQ01,Erreur de données
+53615001,DQ01,Erreur de données
+53615007,DQ01,Erreur de données
+53615008,DQ01,Erreur de données
+53615011,DQ01,Erreur de données
+53615014,DQ01,Erreur de données
+53615018,DQ01,Erreur de données
+53615021,DQ01,Erreur de données
+53615022,DQ01,Erreur de données
+53615023,ST02,Statistique
+53615026,DQ01,Erreur de données
+53615027,DQ01,Erreur de données
+53615038,DQ01,Erreur de données
+53615040,DQ01,Erreur de données
+53615046,DQ01,Erreur de données
+53616005,DQ01,Erreur de données
+53616008,DQ01,Erreur de données
+53616009,DQ01,Erreur de données
+53616010,DQ01,Erreur de données
+53616015,DQ01,Erreur de données
+53616023,DQ01,Erreur de données
+53616025,DQ01,Erreur de données
+53616026,DQ01,Erreur de données
+53616028,DQ01,Erreur de données
+53616031,DQ01,Erreur de données
+53616035,DQ01,Erreur de données
+53616037,DQ01,Erreur de données
+53616038,DQ01,Erreur de données
+53616041,DQ01,Erreur de données
+53616044,DQ01,Erreur de données
+53618003,DQ01,Erreur de données
+53618005,DQ01,Erreur de données
+53619002,DQ01,Erreur de données
+53621002,ST02,Statistique
+53621004,ST02,Statistique
+53621007,DQ01,Erreur de données
+53621009,ST02,Statistique
+53621014,ST02,Statistique
+53621021,ST02,Statistique
+53621030,DQ01,Erreur de données
+53621032,ST02,Statistique
+53621034,ST02,Statistique
+53621040,ST02,Statistique
+53621043,ST02,Statistique
+53621050,DQ01,Erreur de données
+53624002,DQ01,Erreur de données
+55234044,DQ01,Erreur de données
+55239024,ST02,Statistique
+55239032,DQ01,Erreur de données
+55241009,DQ01,Erreur de données
+55241025,DQ01,Erreur de données
+55241033,ST02,Statistique
+55243003,DQ01,Erreur de données
+55243006,DQ01,Erreur de données
+55243009,DQ01,Erreur de données
+55243010,DQ01,Erreur de données
+55243034,DQ01,Erreur de données
+55243037,DQ01,Erreur de données
+55245006,DQ01,Erreur de données
+55245008,DQ01,Erreur de données
+55245020,DQ01,Erreur de données
+55248029,DQ01,Erreur de données
+55249001,DQ01,Erreur de données
+55249006,DQ01,Erreur de données
+55249008,DQ01,Erreur de données
+55249013,DQ01,Erreur de données
+55249014,DQ01,Erreur de données
+55249018,DQ01,Erreur de données
+55249033,DQ01,Erreur de données
+55249053,DQ01,Erreur de données
+55249055,ST02,Statistique
+55249055,IF01,Statistique
+55251020,DQ01,Erreur de données
+55251024,DQ01,Erreur de données
+55252022,DQ01,Erreur de données
+55252035,DQ01,Erreur de données
+55253008,DQ01,Erreur de données
+55253038,DQ01,Erreur de données
+55254005,DQ01,Erreur de données
+55254011,ST02,Statistique
+55254017,DQ01,Erreur de données
+55254018,DQ01,Erreur de données
+55254019,DQ01,Erreur de données
+55254020,ST02,Statistique
+55254020,IF01,Statistique
+55254023,DQ01,Erreur de données
+55254026,ST02,Statistique
+55254027,DQ01,Erreur de données
+55254030,ST02,Statistique
+55254034,DQ01,Erreur de données
+55254038,ST02,Statistique
+55254040,DQ01,Erreur de données
+55254042,ST02,Statistique
+55257017,DQ01,Erreur de données
+55260008,DQ01,Erreur de données
+55261012,DQ01,Erreur de données
+55261025,DQ01,Erreur de données
+55264034,DQ01,Erreur de données
+55265001,ST02,Statistique
+55265006,DQ01,Erreur de données
+55268001,DQ01,Erreur de données
+55268010,DQ01,Erreur de données
+55268012,DQ01,Erreur de données
+55268016,DQ01,Erreur de données
+55268019,DQ01,Erreur de données
+55268023,DQ01,Erreur de données
+55268034,DQ01,Erreur de données
+55268053,DQ01,Erreur de données
+55269003,DQ01,Erreur de données
+55269011,DQ01,Erreur de données
+55269023,DQ01,Erreur de données
+55269025,DQ01,Erreur de données
+55275003,DQ01,Erreur de données
+55275004,ST02,Statistique
+55275015,DQ01,Erreur de données
+55275017,ST02,Statistique
+55276004,DQ01,Erreur de données
+55276014,ST02,Statistique
+55276015,DQ01,Erreur de données
+55277002,DQ01,Erreur de données
+55277007,DQ01,Erreur de données
+55280008,ST02,Statistique
+55280008,IF01,Statistique
+55280015,ST02,Statistique
+55280015,IF01,Statistique
+55282001,ST02,Statistique
+55282007,ST02,Statistique
+55282010,ST02,Statistique
+55282012,DQ01,Erreur de données
+55282016,DQ01,Erreur de données
+55282036,DQ01,Erreur de données
+55282039,DQ01,Erreur de données
+55282041,DQ01,Erreur de données
+55282047,DQ01,Erreur de données
+55282048,DQ01,Erreur de données
+55283017,DQ01,Erreur de données
+55287006,DQ01,Erreur de données
+55291014,DQ01,Erreur de données
+55294004,DQ01,Erreur de données
+55294023,DQ01,Erreur de données
+55294025,DQ01,Erreur de données
+55294033,DQ01,Erreur de données
+55294037,DQ01,Erreur de données
+55294041,DQ01,Erreur de données
+55295011,DQ01,Erreur de données
+55297011,DQ01,Erreur de données
+55297017,DQ01,Erreur de données
+55297019,DQ01,Erreur de données
+55297042,DQ01,Erreur de données
+55297045,DQ01,Erreur de données
+55297057,ST02,Statistique
+55297063,DQ01,Erreur de données
+55297066,DQ01,Erreur de données
+55301020,DQ01,Erreur de données
+55301032,DQ01,Erreur de données
+55301036,DQ01,Erreur de données
+55301046,DQ01,Erreur de données
+55303020,DQ01,Erreur de données
+55303023,ST02,Statistique
+55303024,ST02,Statistique
+55309011,ST02,Statistique
+55309015,ST02,Statistique
+55309015,IF01,Statistique
+55309029,DQ01,Erreur de données
+55309032,DQ01,Erreur de données
+55309033,DQ01,Erreur de données
+55309034,DQ01,Erreur de données
+55311005,DQ01,Erreur de données
+55311007,DQ01,Erreur de données
+55311013,ST02,Statistique
+55311021,DQ01,Erreur de données
+55311022,DQ01,Erreur de données
+55311030,DQ01,Erreur de données
+55313003,DQ01,Erreur de données
+55322003,DQ01,Erreur de données
+55322005,DQ01,Erreur de données
+55322011,DQ01,Erreur de données
+55322020,DQ01,Erreur de données
+55322028,DQ01,Erreur de données
+55322034,DQ01,Erreur de données
+55323008,DQ01,Erreur de données
+55323010,DQ01,Erreur de données
+55323011,DQ01,Erreur de données
+55323015,DQ01,Erreur de données
+55323019,DQ01,Erreur de données
+55323028,DQ01,Erreur de données
+55323032,DQ01,Erreur de données
+55323034,ST02,Statistique
+55324006,DQ01,Erreur de données
+55324015,DQ01,Erreur de données
+55324016,DQ01,Erreur de données
+55324017,DQ01,Erreur de données
+55324020,DQ01,Erreur de données
+55324021,DQ01,Erreur de données
+55324023,DQ01,Erreur de données
+55324030,DQ01,Erreur de données
+55324035,ST02,Statistique
+55325004,ST02,Statistique
+55325012,ST02,Statistique
+55328014,DQ01,Erreur de données
+55328018,DQ01,Erreur de données
+55328019,DQ01,Erreur de données
+55328024,DQ01,Erreur de données
+55328040,DQ01,Erreur de données
+57012013,DQ01,Erreur de données
+57012014,DQ01,Erreur de données
+57012017,DQ01,Erreur de données
+57012026,DQ01,Erreur de données
+57012039,ST02,Statistique
+57012042,DQ01,Erreur de données
+57023001,DQ01,Erreur de données
+57023007,DQ01,Erreur de données
+57023010,DQ01,Erreur de données
+57023029,DQ01,Erreur de données
+57023030,DQ01,Erreur de données
+57023031,DQ01,Erreur de données
+57029004,DQ01,Erreur de données
+57030035,ST02,Statistique
+57037001,DQ01,Erreur de données
+57037016,ST02,Statistique
+57038008,DQ01,Erreur de données
+57041003,ST02,Statistique
+57041003,IF01,Statistique
+57045004,ST02,Statistique
+57045006,ST02,Statistique
+57045006,IF01,Statistique
+57046007,DQ01,Erreur de données
+57046011,DQ01,Erreur de données
+57046020,DQ01,Erreur de données
+57046022,DQ01,Erreur de données
+57046036,DQ01,Erreur de données
+57046052,DQ01,Erreur de données
+57046054,DQ01,Erreur de données
+57046062,DQ01,Erreur de données
+57046064,DQ01,Erreur de données
+57046067,ST02,Statistique
+57046067,IF01,Statistique
+57051006,DQ01,Erreur de données
+57051020,DQ01,Erreur de données
+57051022,DQ01,Erreur de données
+57051028,ST02,Statistique
+57051035,DQ01,Erreur de données
+57051036,DQ01,Erreur de données
+57051039,DQ01,Erreur de données
+57051040,DQ01,Erreur de données
+57054021,DQ01,Erreur de données
+57054022,ST02,Statistique
+57054026,DQ01,Erreur de données
+57057006,DQ01,Erreur de données
+57061006,ST02,Statistique
+57061008,DQ01,Erreur de données
+57061030,DQ01,Erreur de données
+57061035,DQ01,Erreur de données
+57061040,DQ01,Erreur de données
+57061041,ST02,Statistique
+57061041,IF01,Statistique
+57061046,DQ01,Erreur de données
+57065011,DQ01,Erreur de données
+57065036,DQ01,Erreur de données
+57065038,DQ01,Erreur de données
+57065048,DQ01,Erreur de données
+57065055,DQ01,Erreur de données
+57067002,DQ01,Erreur de données
+57067007,DQ01,Erreur de données
+57067013,DQ01,Erreur de données
+57067014,DQ01,Erreur de données
+57067029,ST02,Statistique
+57067057,DQ01,Erreur de données
+57067058,DQ01,Erreur de données
+57074004,ST02,Statistique
+57075012,ST02,Statistique
+57080027,DQ01,Erreur de données
+57086018,DQ01,Erreur de données
+57086026,DQ01,Erreur de données
+57086030,DQ01,Erreur de données
+57088016,DQ01,Erreur de données
+57098011,DQ01,Erreur de données
+57099001,DQ01,Erreur de données
+57099003,DQ01,Erreur de données
+57099012,DQ01,Erreur de données
+57099013,ST02,Statistique
+57099022,ST02,Statistique
+57099026,DQ01,Erreur de données
+57099029,ST02,Statistique
+57104007,DQ01,Erreur de données
+57105001,ST02,Statistique
+57105004,DQ01,Erreur de données
+57105006,ST02,Statistique
+57105006,IF01,Statistique
+57105009,DQ01,Erreur de données
+57105011,DQ01,Erreur de données
+57105012,DQ01,Erreur de données
+57105019,ST02,Statistique
+57105024,DQ01,Erreur de données
+57105025,ST02,Statistique
+57105025,IF01,Statistique
+57121011,DQ01,Erreur de données
+57121035,DQ01,Erreur de données
+57122003,DQ01,Erreur de données
+57122021,DQ01,Erreur de données
+57122023,DQ01,Erreur de données
+57122024,DQ01,Erreur de données
+57122027,DQ01,Erreur de données
+57122034,DQ01,Erreur de données
+57125010,DQ01,Erreur de données
+57125011,DQ01,Erreur de données
+57125013,DQ01,Erreur de données
+57125015,DQ01,Erreur de données
+57125018,DQ01,Erreur de données
+57125022,DQ01,Erreur de données
+57127008,ST02,Statistique
+57132001,DQ01,Erreur de données
+57132013,DQ01,Erreur de données
+57132020,DQ01,Erreur de données
+57132021,DQ01,Erreur de données
+57132028,DQ01,Erreur de données
+57136004,ST02,Statistique
+57136006,ST02,Statistique
+57136013,ST02,Statistique
+57136035,DQ01,Erreur de données
+57136037,ST02,Statistique
+57138004,DQ01,Erreur de données
+57138016,DQ01,Erreur de données
+57143002,ST02,Statistique
+57143010,DQ01,Erreur de données
+57143016,ST02,Statistique
+57143027,DQ01,Erreur de données
+57143028,DQ01,Erreur de données
+57144033,DQ01,Erreur de données
+57150007,ST02,Statistique
+57150010,ST02,Statistique
+57150012,ST02,Statistique
+57150015,ST02,Statistique
+57150033,ST02,Statistique
+57150033,IF01,Statistique
+57154001,ST02,Statistique
+57154012,ST02,Statistique
+57154016,DQ01,Erreur de données
+57154020,DQ01,Erreur de données
+57154021,DQ01,Erreur de données
+57154030,DQ01,Erreur de données
+57154031,ST02,Statistique
+57155003,DQ01,Erreur de données
+57168002,DQ01,Erreur de données
+57168039,ST02,Statistique
+57180007,DQ01,Erreur de données
+57180010,DQ01,Erreur de données
+57180014,ST02,Statistique
+57180019,ST02,Statistique
+57180025,ST02,Statistique
+57186005,DQ01,Erreur de données
+57186007,ST02,Statistique
+57186015,ST02,Statistique
+57186019,DQ01,Erreur de données
+57186031,ST02,Statistique
+57186037,ST02,Statistique
+57186047,ST02,Statistique
+57186056,ST02,Statistique
+57186056,IF01,Statistique
+58905010,DQ01,Erreur de données
+58907031,DQ01,Erreur de données
+58908010,ST02,Statistique
+58908023,DQ01,Erreur de données
+58908024,ST02,Statistique
+58908029,DQ01,Erreur de données
+58908031,ST02,Statistique
+58908034,DQ01,Erreur de données
+58908037,ST02,Statistique
+58908041,DQ01,Erreur de données
+58909001,DQ01,Erreur de données
+58909011,DQ01,Erreur de données
+58909019,DQ01,Erreur de données
+58909031,DQ01,Erreur de données
+58909037,DQ01,Erreur de données
+58918031,DQ01,Erreur de données
+58918035,DQ01,Erreur de données
+58918041,DQ01,Erreur de données
+58918043,DQ01,Erreur de données
+58918057,DQ01,Erreur de données
+58919014,DQ01,Erreur de données
+58920009,DQ01,Erreur de données
+58920028,DQ01,Erreur de données
+58920030,DQ01,Erreur de données
+58920031,ST02,Statistique
+58920031,IF01,Statistique
+58920033,DQ01,Erreur de données
+58920038,DQ01,Erreur de données
+58920041,DQ01,Erreur de données
+58922019,DQ01,Erreur de données
+58927006,DQ01,Erreur de données
+58927010,DQ01,Erreur de données
+58927018,DQ01,Erreur de données
+58927034,DQ01,Erreur de données
+58927043,DQ01,Erreur de données
+58931001,DQ01,Erreur de données
+58931026,DQ01,Erreur de données
+58931040,DQ01,Erreur de données
+58931049,DQ01,Erreur de données
+58931051,DQ01,Erreur de données
+58932007,DQ01,Erreur de données
+58932012,DQ01,Erreur de données
+58932014,ST02,Statistique
+58932030,DQ01,Erreur de données
+58932031,DQ01,Erreur de données
+58932032,DQ01,Erreur de données
+58932036,DQ01,Erreur de données
+58932039,ST02,Statistique
+58932041,DQ01,Erreur de données
+58943002,ST02,Statistique
+58943005,DQ01,Erreur de données
+58943013,DQ01,Erreur de données
+58944018,DQ01,Erreur de données
+58944038,DQ01,Erreur de données
+58946022,DQ01,Erreur de données
+58950007,DQ01,Erreur de données
+58950020,DQ01,Erreur de données
+58951002,DQ01,Erreur de données
+58951011,DQ01,Erreur de données
+58956003,ST02,Statistique
+58956008,ST02,Statistique
+58957001,DQ01,Erreur de données
+58958002,DQ01,Erreur de données
+58958005,ST02,Statistique
+58958008,DQ01,Erreur de données
+58958014,DQ01,Erreur de données
+58958016,DQ01,Erreur de données
+58958018,DQ01,Erreur de données
+58958020,DQ01,Erreur de données
+58958033,ST02,Statistique
+58958037,DQ01,Erreur de données
+58958040,DQ01,Erreur de données
+58959017,DQ01,Erreur de données
+58963007,ST02,Statistique
+58963029,DQ01,Erreur de données
+58970003,DQ01,Erreur de données
+58971005,DQ01,Erreur de données
+58971008,DQ01,Erreur de données
+58971025,DQ01,Erreur de données
+58971026,DQ01,Erreur de données
+58971036,DQ01,Erreur de données
+58972015,ST02,Statistique
+58972020,DQ01,Erreur de données
+58972024,DQ01,Erreur de données
+58974008,DQ01,Erreur de données
+58974010,DQ01,Erreur de données
+58974016,DQ01,Erreur de données
+58974034,DQ01,Erreur de données
+58974036,DQ01,Erreur de données
+58975030,ST02,Statistique
+58976019,DQ01,Erreur de données
+58978003,DQ01,Erreur de données
+58980003,ST02,Statistique
+58980004,ST02,Statistique
+58980004,IF01,Statistique
+58980007,ST02,Statistique
+58980007,IF01,Statistique
+58980009,ST02,Statistique
+58980021,ST02,Statistique
+58981003,DQ01,Erreur de données
+58981025,DQ01,Erreur de données
+58981027,DQ01,Erreur de données
+58981049,DQ01,Erreur de données
+58981054,DQ01,Erreur de données
+59010032,DQ01,Erreur de données
+59010045,DQ01,Erreur de données
+59011003,DQ01,Erreur de données
+59011009,DQ01,Erreur de données
+59011011,ST02,Statistique
+59011015,DQ01,Erreur de données
+59011016,DQ01,Erreur de données
+59011022,DQ01,Erreur de données
+59012039,DQ01,Erreur de données
+59021001,DQ01,Erreur de données
+59023031,DQ01,Erreur de données
+59029030,DQ01,Erreur de données
+59031016,ST02,Statistique
+59037001,DQ01,Erreur de données
+59040007,DQ01,Erreur de données
+59061002,DQ01,Erreur de données
+59064006,DQ01,Erreur de données
+59064030,ST02,Statistique
+59065013,ST02,Statistique
+59068002,ST02,Statistique
+59068011,ST02,Statistique
+59068027,ST02,Statistique
+59068032,ST02,Statistique
+59068037,DQ01,Erreur de données
+59073004,DQ01,Erreur de données
+59074007,DQ01,Erreur de données
+59074018,DQ01,Erreur de données
+59074033,DQ01,Erreur de données
+59074034,DQ01,Erreur de données
+59075041,DQ01,Erreur de données
+61173023,ST02,Statistique
+61179004,ST02,Statistique
+61179017,ST02,Statistique
+61179017,IF01,Statistique
+61182005,DQ01,Erreur de données
+61182031,DQ01,Erreur de données
+61184003,DQ01,Erreur de données
+61184007,ST02,Statistique
+61184014,ST02,Statistique
+61184017,ST02,Statistique
+61184018,ST02,Statistique
+61184021,ST02,Statistique
+61184030,ST02,Statistique
+61186007,ST02,Statistique
+61189016,ST02,Statistique
+61190001,ST02,Statistique
+61190009,DQ01,Erreur de données
+61190012,DQ01,Erreur de données
+61193020,DQ01,Erreur de données
+61195008,DQ01,Erreur de données
+61199008,DQ01,Erreur de données
+61199011,DQ01,Erreur de données
+61199021,DQ01,Erreur de données
+61200014,ST02,Statistique
+61200014,IF01,Statistique
+61200023,DQ01,Erreur de données
+61210005,DQ01,Erreur de données
+61211006,DQ01,Erreur de données
+61215002,DQ01,Erreur de données
+61216025,DQ01,Erreur de données
+61217009,DQ01,Erreur de données
+61218045,DQ01,Erreur de données
+61228010,DQ01,Erreur de données
+61228021,DQ01,Erreur de données
+61229004,DQ01,Erreur de données
+61230002,DQ01,Erreur de données
+61236003,ST02,Statistique
+61238025,DQ01,Erreur de données
+61240026,DQ01,Erreur de données
+61248010,DQ01,Erreur de données
+61248026,DQ01,Erreur de données
+61263017,DQ01,Erreur de données
+63130001,DQ01,Erreur de données
+63131002,ST02,Statistique
+63131015,ST02,Statistique
+63131015,IF01,Statistique
+63131021,ST02,Statistique
+63131022,ST02,Statistique
+63131026,DQ01,Erreur de données
+63133004,DQ01,Erreur de données
+63133019,DQ01,Erreur de données
+63149007,DQ01,Erreur de données
+63157046,DQ01,Erreur de données
+63171028,DQ01,Erreur de données
+63175009,ST02,Statistique
+63177004,ST02,Statistique
+63179004,DQ01,Erreur de données
+63194014,ST01,Statistique
+63200003,DQ01,Erreur de données
+63200008,ST01,Statistique
+63201009,ST02,Statistique
+63204019,ST02,Statistique
+63212004,DQ01,Erreur de données
+63213019,ST02,Statistique
+63214039,DQ01,Erreur de données
+63216020,DQ01,Erreur de données
+63216028,DQ01,Erreur de données
+63216047,DQ01,Erreur de données
+63223016,DQ01,Erreur de données
+63223024,DQ01,Erreur de données
+63224015,ST02,Statistique
+63224017,ST02,Statistique
+63224022,ST02,Statistique
+63241022,ST02,Statistique
+63266016,ST02,Statistique
+63266016,IF01,Statistique
+63281019,ST02,Statistique
+63281019,IF01,Statistique
+63282001,ST02,Statistique
+63282022,ST02,Statistique
+63283003,DQ01,Erreur de données
+63284002,ST02,Statistique
+63284005,ST02,Statistique
+63284005,IF01,Statistique
+63284011,ST02,Statistique
+63284013,ST02,Statistique
+63291001,ST02,Statistique
+63291003,DQ01,Erreur de données
+63291011,DQ01,Erreur de données
+63291027,DQ01,Erreur de données
+63291029,DQ01,Erreur de données
+63291031,DQ01,Erreur de données
+63291032,DQ01,Erreur de données
+65158036,ST02,Statistique
+65158037,DQ01,Erreur de données
+65158040,ST02,Statistique
+65158040,IF01,Statistique
+65160002,DQ01,Erreur de données
+65160016,DQ01,Erreur de données
+65160020,ST02,Statistique
+65160031,DQ01,Erreur de données
+65163010,ST02,Statistique
+65163011,ST02,Statistique
+65164019,DQ01,Erreur de données
+65173007,DQ01,Erreur de données
+65173008,ST02,Statistique
+65177005,ST02,Statistique
+65177005,IF01,Statistique
+65177016,DQ01,Erreur de données
+65177029,DQ01,Erreur de données
+65177032,ST02,Statistique
+65177035,DQ01,Erreur de données
+65189008,DQ01,Erreur de données
+65191014,DQ01,Erreur de données
+65191023,DQ01,Erreur de données
+65191029,DQ01,Erreur de données
+65195005,DQ01,Erreur de données
+65195023,DQ01,Erreur de données
+65200020,DQ01,Erreur de données
+65201010,ST02,Statistique
+65205004,DQ01,Erreur de données
+65205018,DQ01,Erreur de données
+65206018,DQ01,Erreur de données
+65207020,ST02,Statistique
+65207031,DQ01,Erreur de données
+65210019,DQ01,Erreur de données
+65226004,DQ01,Erreur de données
+65232015,ST02,Statistique
+65232017,ST02,Statistique
+65232025,DQ01,Erreur de données
+65235015,DQ01,Erreur de données
+65237014,DQ01,Erreur de données
+65238001,DQ01,Erreur de données
+65238019,DQ01,Erreur de données
+65238022,DQ01,Erreur de données
+65253002,DQ01,Erreur de données
+65253011,DQ01,Erreur de données
+65256003,DQ01,Erreur de données
+65257018,DQ01,Erreur de données
+65257038,DQ01,Erreur de données
+65269011,DQ01,Erreur de données
+65278010,DQ01,Erreur de données
+65293003,DQ01,Erreur de données
+65310004,DQ01,Erreur de données
+65310013,DQ01,Erreur de données
+65312011,DQ01,Erreur de données
+65319013,ST02,Statistique
+65319018,ST02,Statistique
+67260006,ST02,Statistique
+67260019,DQ01,Erreur de données
+67263011,DQ01,Erreur de données
+67266002,DQ01,Erreur de données
+67266005,ST02,Statistique
+67266006,DQ01,Erreur de données
+67266014,DQ01,Erreur de données
+67268001,DQ01,Erreur de données
+67268008,DQ01,Erreur de données
+67268012,DQ01,Erreur de données
+67268017,DQ01,Erreur de données
+67268021,DQ01,Erreur de données
+67268034,DQ01,Erreur de données
+67268038,DQ01,Erreur de données
+67268039,DQ01,Erreur de données
+67270014,ST02,Statistique
+67270014,IF01,Statistique
+67270025,DQ01,Erreur de données
+67271007,DQ01,Erreur de données
+67272006,DQ01,Erreur de données
+67272029,DQ01,Erreur de données
+67273010,DQ01,Erreur de données
+67273024,DQ01,Erreur de données
+67273027,DQ01,Erreur de données
+67273048,DQ01,Erreur de données
+67273054,DQ01,Erreur de données
+67273056,DQ01,Erreur de données
+67274010,DQ01,Erreur de données
+67274029,DQ01,Erreur de données
+67276016,DQ01,Erreur de données
+67276040,DQ01,Erreur de données
+67277043,DQ01,Erreur de données
+67278014,ST02,Statistique
+67278015,DQ01,Erreur de données
+67278022,DQ01,Erreur de données
+67278037,DQ01,Erreur de données
+67280006,ST02,Statistique
+67280018,DQ01,Erreur de données
+67284029,ST02,Statistique
+67284031,DQ01,Erreur de données
+67287007,DQ01,Erreur de données
+67287032,DQ01,Erreur de données
+67289012,DQ01,Erreur de données
+67289014,DQ01,Erreur de données
+67289019,DQ01,Erreur de données
+67289020,DQ01,Erreur de données
+67289030,DQ01,Erreur de données
+67289050,DQ01,Erreur de données
+67289053,DQ01,Erreur de données
+67290010,DQ01,Erreur de données
+67292020,DQ01,Erreur de données
+67294002,DQ01,Erreur de données
+67294011,ST02,Statistique
+67294015,DQ01,Erreur de données
+67294016,DQ01,Erreur de données
+67294017,DQ01,Erreur de données
+67294018,DQ01,Erreur de données
+67294030,DQ01,Erreur de données
+67294031,DQ01,Erreur de données
+67294034,DQ01,Erreur de données
+67295002,ST02,Statistique
+67295020,ST02,Statistique
+67295022,ST02,Statistique
+67295023,ST02,Statistique
+67295024,DQ01,Erreur de données
+67295028,DQ01,Erreur de données
+67297007,DQ01,Erreur de données
+67297008,DQ01,Erreur de données
+67297012,DQ01,Erreur de données
+67297025,DQ01,Erreur de données
+67297033,DQ01,Erreur de données
+67298012,DQ01,Erreur de données
+67298013,ST02,Statistique
+67298015,ST02,Statistique
+67298016,ST02,Statistique
+67298020,DQ01,Erreur de données
+67298022,ST02,Statistique
+67304001,DQ01,Erreur de données
+67304004,ST02,Statistique
+67304005,DQ01,Erreur de données
+67305001,DQ01,Erreur de données
+67305003,ST02,Statistique
+67305005,ST02,Statistique
+67305016,DQ01,Erreur de données
+67305020,DQ01,Erreur de données
+67305024,ST02,Statistique
+67305035,ST02,Statistique
+67305036,DQ01,Erreur de données
+67305039,DQ01,Erreur de données
+67305040,ST02,Statistique
+67305040,IF01,Statistique
+67305044,DQ01,Erreur de données
+67305047,DQ01,Erreur de données
+67314002,DQ01,Erreur de données
+67314012,DQ01,Erreur de données
+67314030,DQ01,Erreur de données
+67314041,DQ01,Erreur de données
+67314044,DQ01,Erreur de données
+67314056,DQ01,Erreur de données
+67315006,DQ01,Erreur de données
+67316002,DQ01,Erreur de données
+67316008,DQ01,Erreur de données
+67316009,DQ01,Erreur de données
+67316010,DQ01,Erreur de données
+67316026,DQ01,Erreur de données
+67316027,DQ01,Erreur de données
+67316030,ST02,Statistique
+67316030,IF01,Statistique
+67316040,DQ01,Erreur de données
+67320020,ST02,Statistique
+67320025,ST02,Statistique
+67321003,ST02,Statistique
+67321007,ST02,Statistique
+67324003,ST02,Statistique
+67324010,DQ01,Erreur de données
+67324018,ST02,Statistique
+67324021,DQ01,Erreur de données
+67324023,DQ01,Erreur de données
+67324030,DQ01,Erreur de données
+67324032,DQ01,Erreur de données
+67324037,ST02,Statistique
+67324039,DQ01,Erreur de données
+67325009,DQ01,Erreur de données
+67325016,DQ01,Erreur de données
+67325023,DQ01,Erreur de données
+67325029,DQ01,Erreur de données
+67325030,DQ01,Erreur de données
+67325034,DQ01,Erreur de données
+67327011,DQ01,Erreur de données
+67327028,DQ01,Erreur de données
+67327032,DQ01,Erreur de données
+67339002,DQ01,Erreur de données
+67339003,ST02,Statistique
+67339005,DQ01,Erreur de données
+67339007,DQ01,Erreur de données
+67339009,DQ01,Erreur de données
+67339019,DQ01,Erreur de données
+67339021,DQ01,Erreur de données
+67339026,DQ01,Erreur de données
+67343007,DQ01,Erreur de données
+67343011,DQ01,Erreur de données
+67343015,DQ01,Erreur de données
+67343026,DQ01,Erreur de données
+67343036,DQ01,Erreur de données
+67343037,DQ01,Erreur de données
+67343039,DQ01,Erreur de données
+67346002,ST02,Statistique
+67347012,DQ01,Erreur de données
+67347020,DQ01,Erreur de données
+67347023,DQ01,Erreur de données
+67347028,DQ01,Erreur de données
+67347029,DQ01,Erreur de données
+67347031,DQ01,Erreur de données
+67348005,DQ01,Erreur de données
+67349002,DQ01,Erreur de données
+67349009,DQ01,Erreur de données
+67349013,DQ01,Erreur de données
+67349028,DQ01,Erreur de données
+67349031,DQ01,Erreur de données
+67349035,DQ01,Erreur de données
+69388001,DQ01,Erreur de données
+69393014,DQ01,Erreur de données
+69399015,DQ01,Erreur de données
+69401010,DQ01,Erreur de données
+69401011,DQ01,Erreur de données
+69401022,DQ01,Erreur de données
+69401025,DQ01,Erreur de données
+69401028,DQ01,Erreur de données
+69401031,DQ01,Erreur de données
+69404003,DQ01,Erreur de données
+69406035,DQ01,Erreur de données
+69407001,DQ01,Erreur de données
+69408003,DQ01,Erreur de données
+69408004,DQ01,Erreur de données
+69408005,DQ01,Erreur de données
+69408026,ST02,Statistique
+69408030,DQ01,Erreur de données
+69408031,ST02,Statistique
+69408032,ST02,Statistique
+69408038,DQ01,Erreur de données
+69412027,DQ01,Erreur de données
+69413001,DQ01,Erreur de données
+69413006,DQ01,Erreur de données
+69413011,DQ01,Erreur de données
+69413017,DQ01,Erreur de données
+69413022,DQ01,Erreur de données
+69413023,DQ01,Erreur de données
+69414012,ST02,Statistique
+69416001,DQ01,Erreur de données
+69416008,ST02,Statistique
+69418006,DQ01,Erreur de données
+69418011,DQ01,Erreur de données
+69418022,DQ01,Erreur de données
+69418029,DQ01,Erreur de données
+69422005,DQ01,Erreur de données
+69422007,DQ01,Erreur de données
+69422017,DQ01,Erreur de données
+69422022,DQ01,Erreur de données
+69422026,DQ01,Erreur de données
+69422043,DQ01,Erreur de données
+69422044,DQ01,Erreur de données
+69422045,DQ01,Erreur de données
+69422047,DQ01,Erreur de données
+69422053,ST02,Statistique
+69422056,DQ01,Erreur de données
+69422057,DQ01,Erreur de données
+69422058,DQ01,Erreur de données
+69424004,ST02,Statistique
+69424005,DQ01,Erreur de données
+69426008,DQ01,Erreur de données
+69426013,DQ01,Erreur de données
+69426019,DQ01,Erreur de données
+69426028,ST02,Statistique
+69426028,IF01,Statistique
+69426043,DQ01,Erreur de données
+69426044,DQ01,Erreur de données
+69426046,DQ01,Erreur de données
+69430004,ST02,Statistique
+69433003,ST02,Statistique
+69433008,ST02,Statistique
+69433009,ST02,Statistique
+69433011,ST02,Statistique
+69433012,ST02,Statistique
+69437001,DQ01,Erreur de données
+69437008,ST02,Statistique
+69437013,DQ01,Erreur de données
+69437019,DQ01,Erreur de données
+69437027,DQ01,Erreur de données
+69437028,DQ01,Erreur de données
+69437029,DQ01,Erreur de données
+69437034,DQ01,Erreur de données
+69437037,DQ01,Erreur de données
+69437039,DQ01,Erreur de données
+69442006,DQ01,Erreur de données
+69442009,DQ01,Erreur de données
+69442013,DQ01,Erreur de données
+69442020,DQ01,Erreur de données
+69442021,DQ01,Erreur de données
+69442044,DQ01,Erreur de données
+69442054,DQ01,Erreur de données
+69444004,DQ01,Erreur de données
+69444007,DQ01,Erreur de données
+69444008,DQ01,Erreur de données
+69444021,DQ01,Erreur de données
+69444026,DQ01,Erreur de données
+69444028,DQ01,Erreur de données
+69444030,DQ01,Erreur de données
+69444046,ST02,Statistique
+69444054,DQ01,Erreur de données
+69447002,DQ01,Erreur de données
+69447006,DQ01,Erreur de données
+69447021,DQ01,Erreur de données
+69448007,ST02,Statistique
+69450015,ST02,Statistique
+69450015,IF01,Statistique
+69451001,ST02,Statistique
+69452003,DQ01,Erreur de données
+69454007,DQ01,Erreur de données
+69454011,DQ01,Erreur de données
+69454014,DQ01,Erreur de données
+69454015,DQ01,Erreur de données
+69454016,DQ01,Erreur de données
+69454018,DQ01,Erreur de données
+69454021,DQ01,Erreur de données
+69454022,ST02,Statistique
+69454023,ST02,Statistique
+69454027,ST02,Statistique
+69454027,IF01,Statistique
+69454035,DQ01,Erreur de données
+69454040,ST02,Statistique
+69456006,DQ01,Erreur de données
+69456018,DQ01,Erreur de données
+69456021,DQ01,Erreur de données
+69456029,DQ01,Erreur de données
+69456042,DQ01,Erreur de données
+69456043,DQ01,Erreur de données
+69462004,DQ01,Erreur de données
+69464007,DQ01,Erreur de données
+69464018,DQ01,Erreur de données
+69464020,DQ01,Erreur de données
+69464031,DQ01,Erreur de données
+69464032,DQ01,Erreur de données
+69464043,DQ01,Erreur de données
+69464050,DQ01,Erreur de données
+69464051,DQ01,Erreur de données
+69468001,DQ01,Erreur de données
+69468003,DQ01,Erreur de données
+69468005,DQ01,Erreur de données
+69468006,DQ01,Erreur de données
+69468007,DQ01,Erreur de données
+69471002,DQ01,Erreur de données
+69471003,DQ01,Erreur de données
+69471004,DQ01,Erreur de données
+69471005,DQ01,Erreur de données
+69471007,ST02,Statistique
+69471010,DQ01,Erreur de données
+69471011,ST02,Statistique
+69471025,DQ01,Erreur de données
+69471035,DQ01,Erreur de données
+69471036,ST02,Statistique
+69473001,DQ01,Erreur de données
+69473004,DQ01,Erreur de données
+69475005,ST02,Statistique
+69475019,DQ01,Erreur de données
+69475030,DQ01,Erreur de données
+69475034,DQ01,Erreur de données
+69475037,DQ01,Erreur de données
+69476010,DQ01,Erreur de données
+69476012,DQ01,Erreur de données
+69479016,DQ01,Erreur de données
+69485005,DQ01,Erreur de données
+69493005,DQ01,Erreur de données
+69499004,DQ01,Erreur de données
+69500004,DQ01,Erreur de données
+69500005,DQ01,Erreur de données
+69501021,DQ01,Erreur de données
+69501024,DQ01,Erreur de données
+69501030,DQ01,Erreur de données
+69503016,ST02,Statistique
+69503039,DQ01,Erreur de données
+69505007,DQ01,Erreur de données
+69508001,ST02,Statistique
+69508001,IF01,Statistique
+69508007,ST02,Statistique
+69508033,ST02,Statistique
+69511008,DQ01,Erreur de données
+69511013,DQ01,Erreur de données
+69511032,DQ01,Erreur de données
+69518021,DQ01,Erreur de données
+69518025,ST02,Statistique
+69520012,DQ01,Erreur de données
+69520014,DQ01,Erreur de données
+69520030,DQ01,Erreur de données
+69520036,DQ01,Erreur de données
+69521012,ST02,Statistique
+69521018,ST02,Statistique
+69522020,DQ01,Erreur de données
+69522021,DQ01,Erreur de données
+69522028,DQ01,Erreur de données
+69522035,DQ01,Erreur de données
+69526003,DQ01,Erreur de données
+69526005,DQ01,Erreur de données
+69526009,DQ01,Erreur de données
+69526015,DQ01,Erreur de données
+69526019,DQ01,Erreur de données
+69526024,DQ01,Erreur de données
+69528020,DQ01,Erreur de données
+69528021,DQ01,Erreur de données
+69528023,DQ01,Erreur de données
+69528026,DQ01,Erreur de données
+69529001,DQ01,Erreur de données
+69531013,ST02,Statistique
+69531013,IF01,Statistique
+69531024,ST02,Statistique
+69531027,ST02,Statistique
+69531028,ST02,Statistique
+69531029,ST02,Statistique
+69531031,ST02,Statistique
+69531034,ST02,Statistique
+69532006,ST02,Statistique
+69532012,DQ01,Erreur de données
+69532020,DQ01,Erreur de données
+69532027,DQ01,Erreur de données
+69532034,DQ01,Erreur de données
+69532036,DQ01,Erreur de données
+69533005,DQ01,Erreur de données
+69533013,DQ01,Erreur de données
+69533020,DQ01,Erreur de données
+69533023,DQ01,Erreur de données
+69533029,DQ01,Erreur de données
+69533032,DQ01,Erreur de données
+69535001,ST02,Statistique
+69535005,ST02,Statistique
+69535007,ST02,Statistique
+69535010,DQ01,Erreur de données
+69535018,DQ01,Erreur de données
+69535026,DQ01,Erreur de données
+69535027,ST02,Statistique
+69535028,ST02,Statistique
+69536003,DQ01,Erreur de données
+69536017,DQ01,Erreur de données
+69536018,DQ01,Erreur de données
+69536024,DQ01,Erreur de données
+69536028,DQ01,Erreur de données
+69536031,DQ01,Erreur de données
+69540002,ST02,Statistique
+69540010,DQ01,Erreur de données
+69540012,DQ01,Erreur de données
+69540015,DQ01,Erreur de données
+69540017,DQ01,Erreur de données
+69540029,DQ01,Erreur de données
+69540036,DQ01,Erreur de données
+69540040,DQ01,Erreur de données
+69541001,DQ01,Erreur de données
+69541004,DQ01,Erreur de données
+69541005,DQ01,Erreur de données
+69541009,DQ01,Erreur de données
+69545013,DQ01,Erreur de données
+69550012,ST02,Statistique
+69558001,ST02,Statistique
+69558012,DQ01,Erreur de données
+69558014,ST02,Statistique
+69558014,IF01,Statistique
+69558015,ST02,Statistique
+69558028,ST02,Statistique
+69559001,DQ01,Erreur de données
+69560010,DQ01,Erreur de données
+69560020,DQ01,Erreur de données
+69561003,ST02,Statistique
+69561006,DQ01,Erreur de données
+69561015,DQ01,Erreur de données
+69561020,DQ01,Erreur de données
+69561023,DQ01,Erreur de données
+69561026,ST02,Statistique
+69561030,DQ01,Erreur de données
+69561038,DQ01,Erreur de données
+69561039,DQ01,Erreur de données
+69561042,ST02,Statistique
+69561045,ST02,Statistique
+69561053,DQ01,Erreur de données
+69562001,DQ01,Erreur de données
+69562002,DQ01,Erreur de données
+71779009,DQ01,Erreur de données
+71779022,DQ01,Erreur de données
+71779023,DQ01,Erreur de données
+71779024,DQ01,Erreur de données
+71779025,DQ01,Erreur de données
+71780003,DQ01,Erreur de données
+71780013,DQ01,Erreur de données
+71780018,DQ01,Erreur de données
+71780019,DQ01,Erreur de données
+71780020,DQ01,Erreur de données
+71783007,DQ01,Erreur de données
+71783018,DQ01,Erreur de données
+71783020,DQ01,Erreur de données
+71783029,DQ01,Erreur de données
+71783035,DQ01,Erreur de données
+71783039,DQ01,Erreur de données
+71783040,DQ01,Erreur de données
+71783043,DQ01,Erreur de données
+71784002,ST02,Statistique
+71784004,DQ01,Erreur de données
+71784013,DQ01,Erreur de données
+71784021,DQ01,Erreur de données
+71784022,ST02,Statistique
+71784028,ST02,Statistique
+71784028,IF01,Statistique
+71784039,DQ01,Erreur de données
+71784043,DQ01,Erreur de données
+71785004,DQ01,Erreur de données
+71792013,DQ01,Erreur de données
+71794008,DQ01,Erreur de données
+71794009,DQ01,Erreur de données
+71794013,DQ01,Erreur de données
+71794016,DQ01,Erreur de données
+71794017,DQ01,Erreur de données
+71794018,DQ01,Erreur de données
+71794026,DQ01,Erreur de données
+71794032,DQ01,Erreur de données
+71794033,DQ01,Erreur de données
+71794040,DQ01,Erreur de données
+71794053,DQ01,Erreur de données
+71794057,DQ01,Erreur de données
+71795017,DQ01,Erreur de données
+71796002,ST02,Statistique
+71796007,ST02,Statistique
+71797005,DQ01,Erreur de données
+71797013,DQ01,Erreur de données
+71797030,ST02,Statistique
+71797030,IF01,Statistique
+71797033,DQ01,Erreur de données
+71797034,ST02,Statistique
+71797035,DQ01,Erreur de données
+71797041,DQ01,Erreur de données
+71797045,DQ01,Erreur de données
+71801001,DQ01,Erreur de données
+71801003,DQ01,Erreur de données
+71801005,DQ01,Erreur de données
+71801013,DQ01,Erreur de données
+71801016,DQ01,Erreur de données
+71801017,DQ01,Erreur de données
+71801029,DQ01,Erreur de données
+71801037,DQ01,Erreur de données
+71801039,DQ01,Erreur de données
+71801040,DQ01,Erreur de données
+71803021,DQ01,Erreur de données
+71803022,DQ01,Erreur de données
+71803023,DQ01,Erreur de données
+71803040,DQ01,Erreur de données
+71803044,DQ01,Erreur de données
+71804003,DQ01,Erreur de données
+71805001,DQ01,Erreur de données
+71805010,DQ01,Erreur de données
+71805013,DQ01,Erreur de données
+71805015,DQ01,Erreur de données
+71805035,DQ01,Erreur de données
+71805036,DQ01,Erreur de données
+71805047,DQ01,Erreur de données
+71806003,DQ01,Erreur de données
+71806015,DQ01,Erreur de données
+71806026,DQ01,Erreur de données
+71806028,DQ01,Erreur de données
+71808006,DQ01,Erreur de données
+71808007,DQ01,Erreur de données
+71808009,DQ01,Erreur de données
+71808011,DQ01,Erreur de données
+71808025,DQ01,Erreur de données
+71808027,DQ01,Erreur de données
+71808030,DQ01,Erreur de données
+71818001,ST02,Statistique
+71818015,ST02,Statistique
+71819013,DQ01,Erreur de données
+71819014,DQ01,Erreur de données
+71819015,DQ01,Erreur de données
+71819036,DQ01,Erreur de données
+71820005,ST02,Statistique
+71824008,DQ01,Erreur de données
+71824017,DQ01,Erreur de données
+71824022,ST02,Statistique
+71826011,DQ01,Erreur de données
+71826023,DQ01,Erreur de données
+71828009,ST02,Statistique
+71829010,DQ01,Erreur de données
+71829026,DQ01,Erreur de données
+71829028,DQ01,Erreur de données
+71830004,DQ01,Erreur de données
+71830008,DQ01,Erreur de données
+71830009,DQ01,Erreur de données
+71830018,DQ01,Erreur de données
+71830024,DQ01,Erreur de données
+71830039,DQ01,Erreur de données
+71830042,DQ01,Erreur de données
+71832008,DQ01,Erreur de données
+71832010,DQ01,Erreur de données
+71832021,DQ01,Erreur de données
+71836001,DQ01,Erreur de données
+71836010,DQ01,Erreur de données
+71836014,DQ01,Erreur de données
+71836020,ST02,Statistique
+71836022,DQ01,Erreur de données
+71836023,DQ01,Erreur de données
+71836030,ST02,Statistique
+71836033,DQ01,Erreur de données
+71839002,ST02,Statistique
+71839003,DQ01,Erreur de données
+71839012,ST02,Statistique
+71839016,DQ01,Erreur de données
+71839017,DQ01,Erreur de données
+71839018,DQ01,Erreur de données
+71839019,DQ01,Erreur de données
+71839022,DQ01,Erreur de données
+71839028,DQ01,Erreur de données
+71841004,DQ01,Erreur de données
+71841006,DQ01,Erreur de données
+71841007,DQ01,Erreur de données
+71841009,ST02,Statistique
+71841011,ST02,Statistique
+71841020,DQ01,Erreur de données
+71841027,DQ01,Erreur de données
+71841028,ST02,Statistique
+71841028,IF01,Statistique
+71841037,DQ01,Erreur de données
+71841039,DQ01,Erreur de données
+71844003,DQ01,Erreur de données
+71844009,ST02,Statistique
+71844011,ST02,Statistique
+71844016,DQ01,Erreur de données
+71844017,DQ01,Erreur de données
+71844024,DQ01,Erreur de données
+71844028,DQ01,Erreur de données
+71845001,DQ01,Erreur de données
+71846003,DQ01,Erreur de données
+71847001,ST02,Statistique
+71847018,ST02,Statistique
+71847021,ST02,Statistique
+71847022,ST02,Statistique
+71851003,DQ01,Erreur de données
+71851019,DQ01,Erreur de données
+71851025,DQ01,Erreur de données
+71851028,DQ01,Erreur de données
+71851029,DQ01,Erreur de données
+71851031,DQ01,Erreur de données
+71851035,DQ01,Erreur de données
+71851038,DQ01,Erreur de données
+71851044,DQ01,Erreur de données
+71852007,ST02,Statistique
+71852014,DQ01,Erreur de données
+71854015,DQ01,Erreur de données
+71863001,DQ01,Erreur de données
+71880002,DQ01,Erreur de données
+71880035,DQ01,Erreur de données
+71881010,DQ01,Erreur de données
+71881021,DQ01,Erreur de données
+71881028,DQ01,Erreur de données
+71881035,DQ01,Erreur de données
+71882008,DQ01,Erreur de données
+71882029,DQ01,Erreur de données
+71884013,DQ01,Erreur de données
+71884024,DQ01,Erreur de données
+71884038,DQ01,Erreur de données
+71884040,DQ01,Erreur de données
+71886002,DQ01,Erreur de données
+71886028,DQ01,Erreur de données
+71886035,DQ01,Erreur de données
+71886037,DQ01,Erreur de données
+71886040,DQ01,Erreur de données
+71889005,DQ01,Erreur de données
+71889012,DQ01,Erreur de données
+71889025,DQ01,Erreur de données
+71889033,DQ01,Erreur de données
+71893011,ST02,Statistique
+71896007,DQ01,Erreur de données
+71896008,DQ01,Erreur de données
+71896023,DQ01,Erreur de données
+71899002,DQ01,Erreur de données
+71902004,DQ01,Erreur de données
+71902018,DQ01,Erreur de données
+71902033,DQ01,Erreur de données
+71902042,DQ01,Erreur de données
+71902044,DQ01,Erreur de données
+71904007,ST02,Statistique
+71907010,ST02,Statistique
+71916003,DQ01,Erreur de données
+71916004,DQ01,Erreur de données
+71916005,DQ01,Erreur de données
+71921003,DQ01,Erreur de données
+71923003,DQ01,Erreur de données
+71933031,DQ01,Erreur de données
+71934003,DQ01,Erreur de données
+71935006,DQ01,Erreur de données
+71936002,DQ01,Erreur de données
+71936012,DQ01,Erreur de données
+71936016,ST02,Statistique
+71936016,IF01,Statistique
+71936030,DQ01,Erreur de données
+71936038,DQ01,Erreur de données
+71936043,DQ01,Erreur de données
+71949003,DQ01,Erreur de données
+71949016,DQ01,Erreur de données
+71949018,DQ01,Erreur de données
+71949033,DQ01,Erreur de données
+71949034,DQ01,Erreur de données
+71949039,DQ01,Erreur de données
+71952008,DQ01,Erreur de données
+71952009,DQ01,Erreur de données
+71952012,ST02,Statistique
+71952022,DQ01,Erreur de données
+71952025,ST02,Statistique
+71952025,IF01,Statistique
+71952030,ST02,Statistique
+71952041,DQ01,Erreur de données

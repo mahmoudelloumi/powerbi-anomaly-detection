@@ -1,0 +1,17 @@
+RuleId,Libelle,TypeAnomalie,Severite,Definition,PisteExplication
+DQ01,Montant incohérent avec la remise,Erreur de données,Moyenne,Sales Amount ≠ Extended Amount × (1 − remise),Remise appliquée mais non renseignée : corriger le champ remise à la source.
+DQ02,Date d'expédition manquante,Erreur de données,Haute,ShipDate vide alors que la commande a plus de 7 jours,Expédition non saisie ou commande bloquée : vérifier avec la logistique.
+DQ03,Quantité nulle ou négative,Erreur de données,Bloquante,Order Quantity ≤ 0,Erreur de saisie ou retour enregistré comme vente.
+DQ04,Prix nul ou négatif,Erreur de données,Bloquante,Unit Price ≤ 0,Article offert ou erreur de tarif.
+DQ05,Expédition avant commande,Erreur de données,Haute,ShipDate < OrderDate,Inversion de dates à la saisie.
+DQ06,Produit inconnu,Erreur de données,Bloquante,ProductKey absent de la table Product,Clé erronée ou référentiel pas à jour.
+DQ07,Montant ≠ quantité × prix,Erreur de données,Haute,Extended Amount ≠ Order Quantity × Unit Price,Calcul erroné dans le système source.
+DQ08,Ligne en double,Erreur de données,Moyenne,"Même commande, produit, quantité, prix et montant",Double import : dédoublonner avant chargement.
+DQ09,Prix au-dessus du catalogue,Erreur de données,Haute,"Unit Price > List Price × 1,05",Virgule décalée ou tarif obsolète.
+DQ10,Rupture de flux d'une catégorie,Erreur de données,Haute,0 vente ≥ 3 jours après 28 jours de ventes chaque jour,Chargement incomplet : vérifier la source avant d'interpréter la baisse.
+ST01,Montant inhabituel pour ce produit,Statistique,—,"z robuste du log(montant) par produit et canal > 3,5",Commande exceptionnelle ou quantité mal saisie.
+ST02,Quantité inhabituelle pour ce produit,Statistique,—,"z robuste de la quantité par produit (revendeurs) > 3,5","Commande en volume, réassort ou multiple erroné."
+ST03,Remise inhabituelle,Statistique,—,"z robuste du ratio prix / catalogue par produit > 3,5","Promotion, négociation ou changement de tarif."
+ST04,Marge inhabituelle pour ce produit,Statistique,—,"z robuste de la marge % par produit et canal > 3,5",Vente à perte ou coût standard pas à jour.
+IF01,Combinaison rare (Isolation Forest),Statistique,—,Parmi les 1 % de lignes les plus isolées,"Combinaison rare de quantité, prix et marge : à examiner."
+TS01,Journée de ventes atypique,Statistique,—,"CA du jour hors de la médiane 28 j ± 3,5 MAD",Événement commercial ou panne d'alimentation des données.
