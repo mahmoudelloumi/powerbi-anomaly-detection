@@ -1,0 +1,6 @@
+Channel,Category,DateDebut,JoursSansVente,MoyenneLignes28j,RuleId,DateKey
+Internet,Bikes,2020-05-31,16,40.5,DQ10,20200531
+Reseller,Bikes,2017-09-30,32,21.6,DQ10,20170930
+Reseller,Bikes,2017-12-01,32,38.5,DQ10,20171201
+Reseller,Clothing,2017-12-01,32,9.7,DQ10,20171201
+Reseller,Clothing,2018-03-01,31,6.3,DQ10,20180301

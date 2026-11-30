@@ -11,3 +11,13 @@ Examples include:
 - Evaluation results.
 
 These outputs may be consumed by the Power BI dashboard.
+## Contents (created by notebook 02)
+
+| File | Grain | Use in Power BI |
+|---|---|---|
+| FactSalesScored.csv | one sales line | fact table: status, score 0–100, reason, explanation |
+| AnomalyReasons.csv | one line × one triggered rule | bridge to RulesCatalog |
+| RulesCatalog.csv | one rule | rule label, type, severity, suggested action |
+| DailyAnomalies.csv | one day × one channel | revenue, expected value, normal band, atypical day |
+| CategoryBreaks.csv | one break | categories that stop selling (rule DQ10) |
+| ComparaisonModeles.csv | one model | recall and number of alerts per model |
