@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="600" viewBox="0 0 680 600" font-family="Segoe UI, Arial, sans-serif">
+<title>Architecture du projet 11 : détection d'anomalies</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#73726C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect x="0" y="0" width="680" height="600" fill="#FFFFFF"/>
+
+<text x="340" y="34" text-anchor="middle" dominant-baseline="central" font-size="18" font-weight="600" fill="#2C2C2A">Projet 11 · Architecture de la détection d'anomalies</text>
+
+<g>
+<rect x="50" y="80" width="260" height="56" rx="8" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1"/>
+<text x="180" y="98" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="600" fill="#444441">1. Données sources</text>
+<text x="180" y="118" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#5F5E5A">AdventureWorks · 121 253 lignes</text>
+</g>
+<line x1="310" y1="108" x2="366" y2="108" stroke="#73726C" stroke-width="1.5" marker-end="url(#arrow)"/>
+<g>
+<rect x="370" y="80" width="260" height="56" rx="8" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1"/>
+<text x="500" y="98" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="600" fill="#444441">2. Préparation (Python)</text>
+<text x="500" y="118" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#5F5E5A">export CSV, jointures, ratios</text>
+</g>
+<line x1="500" y1="136" x2="500" y2="176" stroke="#73726C" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<rect x="30" y="180" width="620" height="136" rx="12" fill="none" stroke="#B4B2A9" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="48" y="200" dominant-baseline="central" font-size="14" font-weight="600" fill="#2C2C2A">3. Détection : 4 détecteurs</text>
+
+<g>
+<rect x="48" y="216" width="137" height="80" rx="8" fill="#FAECE7" stroke="#993C1D" stroke-width="1"/>
+<text x="116.5" y="236" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="600" fill="#712B13">Règles qualité</text>
+<text x="116.5" y="258" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#993C1D">DQ01 à DQ10</text>
+<text x="116.5" y="276" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#993C1D">tests oui / non</text>
+</g>
+<g>
+<rect x="197" y="216" width="137" height="80" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1"/>
+<text x="265.5" y="236" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="600" fill="#3C3489">z-score robuste</text>
+<text x="265.5" y="258" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#534AB7">médiane + MAD</text>
+<text x="265.5" y="276" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#534AB7">même produit, canal</text>
+</g>
+<g>
+<rect x="346" y="216" width="137" height="80" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1"/>
+<text x="414.5" y="236" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="600" fill="#3C3489">Isolation Forest</text>
+<text x="414.5" y="258" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#534AB7">200 arbres (ML)</text>
+<text x="414.5" y="276" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#534AB7">combinaisons rares</text>
+</g>
+<g>
+<rect x="495" y="216" width="137" height="80" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1"/>
+<text x="563.5" y="236" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="600" fill="#3C3489">Série par jour</text>
+<text x="563.5" y="258" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#534AB7">médiane 28 jours</text>
+<text x="563.5" y="276" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#534AB7">ruptures de flux</text>
+</g>
+
+<line x1="340" y1="316" x2="340" y2="356" stroke="#73726C" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<g>
+<rect x="90" y="360" width="500" height="78" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1"/>
+<text x="340" y="380" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="600" fill="#085041">4. Classement et explication</text>
+<text x="340" y="402" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#0F6E56">5 statuts : erreur · anomalie · à surveiller · en attente · normal</text>
+<text x="340" y="420" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#0F6E56">score 0–100 pour trier · une phrase d'explication</text>
+</g>
+
+<line x1="120" y1="438" x2="120" y2="476" stroke="#73726C" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<g>
+<rect x="30" y="480" width="180" height="56" rx="8" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1"/>
+<text x="120" y="498" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="600" fill="#444441">5. Fichiers CSV</text>
+<text x="120" y="518" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#5F5E5A">5 tables de résultats</text>
+</g>
+<line x1="210" y1="508" x2="246" y2="508" stroke="#73726C" stroke-width="1.5" marker-end="url(#arrow)"/>
+<g>
+<rect x="250" y="480" width="180" height="56" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1"/>
+<text x="340" y="498" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="600" fill="#085041">6. Rapport Power BI</text>
+<text x="340" y="518" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#0F6E56">6 pages · seuil réglable</text>
+</g>
+<line x1="430" y1="508" x2="466" y2="508" stroke="#73726C" stroke-width="1.5" marker-end="url(#arrow)"/>
+<g>
+<rect x="470" y="480" width="180" height="56" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1"/>
+<text x="560" y="498" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="600" fill="#085041">7. Décision humaine</text>
+<text x="560" y="518" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#0F6E56">corriger ou confirmer</text>
+</g>
+
+<rect x="40" y="564" width="12" height="12" rx="2" fill="#FAECE7" stroke="#993C1D" stroke-width="1"/>
+<text x="60" y="570" dominant-baseline="central" font-size="12" fill="#5F5E5A">Règles : donnée fausse ?</text>
+<rect x="230" y="564" width="12" height="12" rx="2" fill="#EEEDFE" stroke="#534AB7" stroke-width="1"/>
+<text x="250" y="570" dominant-baseline="central" font-size="12" fill="#5F5E5A">Statistique : donnée rare ?</text>
+<rect x="440" y="564" width="12" height="12" rx="2" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1"/>
+<text x="460" y="570" dominant-baseline="central" font-size="12" fill="#5F5E5A">Résultat pour l'humain</text>
+</svg>
